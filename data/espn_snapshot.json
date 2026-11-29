@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-11-28T19:01:53.043797+00:00",
+  "updated_at_utc": "2026-11-29T19:27:16.522996+00:00",
   "leagues": {
     "2026 Pop-a-Top": {
       "league_id": 820491,
@@ -904,7 +904,7 @@
               "player_id": 4239993,
               "name": "Tee Higgins",
               "lineup_slot_id": 4,
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "OUT",
               "pro_team_id": 4,
               "default_position_id": 3
             },
@@ -1137,7 +1137,7 @@
             {
               "player_id": 4432665,
               "name": "Brock Bowers",
-              "lineup_slot_id": 6,
+              "lineup_slot_id": 20,
               "injury_status": "QUESTIONABLE",
               "pro_team_id": 13,
               "default_position_id": 4
@@ -1185,7 +1185,7 @@
             {
               "player_id": 4361050,
               "name": "Isaiah Likely",
-              "lineup_slot_id": 20,
+              "lineup_slot_id": 6,
               "injury_status": "ACTIVE",
               "pro_team_id": 19,
               "default_position_id": 4
@@ -2031,8 +2031,8 @@
             {
               "player_id": 4239993,
               "name": "Tee Higgins",
-              "lineup_slot_id": 4,
-              "injury_status": "QUESTIONABLE",
+              "lineup_slot_id": 20,
+              "injury_status": "OUT",
               "pro_team_id": 4,
               "default_position_id": 3
             },
@@ -2071,7 +2071,7 @@
             {
               "player_id": 3916433,
               "name": "Jakobi Meyers",
-              "lineup_slot_id": 20,
+              "lineup_slot_id": 4,
               "injury_status": "ACTIVE",
               "pro_team_id": 30,
               "default_position_id": 3
@@ -2603,7 +2603,7 @@
             {
               "player_id": 4432665,
               "name": "Brock Bowers",
-              "lineup_slot_id": 6,
+              "lineup_slot_id": 20,
               "injury_status": "QUESTIONABLE",
               "pro_team_id": 13,
               "default_position_id": 4
@@ -2643,7 +2643,7 @@
             {
               "player_id": 4432620,
               "name": "Parker Washington",
-              "lineup_slot_id": 3,
+              "lineup_slot_id": 20,
               "injury_status": "OUT",
               "pro_team_id": 30,
               "default_position_id": 3
@@ -2689,14 +2689,6 @@
               "default_position_id": 16
             },
             {
-              "player_id": 4429059,
-              "name": "Woody Marks",
-              "lineup_slot_id": 20,
-              "injury_status": "ACTIVE",
-              "pro_team_id": 34,
-              "default_position_id": 2
-            },
-            {
               "player_id": 5082424,
               "name": "Dominic Zvada",
               "lineup_slot_id": 20,
@@ -2715,10 +2707,18 @@
             {
               "player_id": 4360635,
               "name": "Chig Okonkwo",
-              "lineup_slot_id": 20,
+              "lineup_slot_id": 6,
               "injury_status": "ACTIVE",
               "pro_team_id": 28,
               "default_position_id": 4
+            },
+            {
+              "player_id": 4362619,
+              "name": "Chris Rodriguez Jr.",
+              "lineup_slot_id": 3,
+              "injury_status": "ACTIVE",
+              "pro_team_id": 30,
+              "default_position_id": 2
             }
           ]
         },
@@ -2899,14 +2899,6 @@
               "default_position_id": 3
             },
             {
-              "player_id": 4431452,
-              "name": "Drake Maye",
-              "lineup_slot_id": 20,
-              "injury_status": "OUT",
-              "pro_team_id": 17,
-              "default_position_id": 1
-            },
-            {
               "player_id": 4429615,
               "name": "Zay Flowers",
               "lineup_slot_id": 20,
@@ -2973,7 +2965,7 @@
             {
               "player_id": 4361741,
               "name": "Brock Purdy",
-              "lineup_slot_id": 0,
+              "lineup_slot_id": 20,
               "injury_status": "OUT",
               "pro_team_id": 25,
               "default_position_id": 1
@@ -3009,6 +3001,14 @@
               "injury_status": "ACTIVE",
               "pro_team_id": 5,
               "default_position_id": 3
+            },
+            {
+              "player_id": 3122840,
+              "name": "Deshaun Watson",
+              "lineup_slot_id": 0,
+              "injury_status": "ACTIVE",
+              "pro_team_id": 5,
+              "default_position_id": 1
             }
           ]
         },
@@ -3321,7 +3321,7 @@
               "player_id": 4047646,
               "name": "A.J. Brown",
               "lineup_slot_id": 20,
-              "injury_status": "OUT",
+              "injury_status": "INJURY_RESERVE",
               "pro_team_id": 17,
               "default_position_id": 3
             },
