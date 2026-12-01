@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-11-29T19:27:15.856289+00:00",
+  "updated_at_utc": "2026-12-01T00:12:03.007284+00:00",
   "season": "2026",
   "week": 12,
   "leagues": {
@@ -307,104 +307,104 @@
       ],
       "unrostered_trending_adds": [
         {
-          "id": "12773",
-          "name": "DJ Uiagalelei",
-          "adds": 207801
+          "id": "12524",
+          "name": "Shedeur Sanders",
+          "adds": 226056
         },
         {
           "id": "2505",
           "name": "Darren Waller",
-          "adds": 206964
-        },
-        {
-          "id": "13394",
-          "name": "Josh Cameron",
-          "adds": 182578
-        },
-        {
-          "id": "4017",
-          "name": "Deshaun Watson",
-          "adds": 165496
+          "adds": 207441
         },
         {
           "id": "9482",
           "name": "Michael Mayer",
-          "adds": 156528
+          "adds": 200556
         },
         {
-          "id": "11631",
-          "name": "Brian Thomas Jr.",
-          "adds": 133370
+          "id": "13285",
+          "name": "Malachi Fields",
+          "adds": 195750
         },
         {
           "id": "13322",
           "name": "Sam Roush",
-          "adds": 126854
-        },
-        {
-          "id": "9480",
-          "name": "Brenton Strange",
-          "adds": 123021
-        },
-        {
-          "id": "1373",
-          "name": "Geno Smith",
-          "adds": 81556
-        },
-        {
-          "id": "12496",
-          "name": "Tai Felton",
-          "adds": 78126
-        },
-        {
-          "id": "NE",
-          "name": "NE",
-          "adds": 78071
-        },
-        {
-          "id": "4177",
-          "name": "Mack Hollins",
-          "adds": 69654
-        },
-        {
-          "id": "10226",
-          "name": "Andrei Iosivas",
-          "adds": 62586
-        },
-        {
-          "id": "13264",
-          "name": "Dohnte Meyers",
-          "adds": 57582
-        },
-        {
-          "id": "4147",
-          "name": "Samaje Perine",
-          "adds": 52172
-        },
-        {
-          "id": "11565",
-          "name": "J.J. McCarthy",
-          "adds": 50151
+          "adds": 191016
         },
         {
           "id": "11557",
           "name": "Joe Milton",
-          "adds": 49764
+          "adds": 176504
         },
         {
-          "id": "3214",
-          "name": "Hunter Henry",
-          "adds": 48294
-        },
-        {
-          "id": "11625",
-          "name": "Adonai Mitchell",
-          "adds": 45768
+          "id": "6783",
+          "name": "Jerry Jeudy",
+          "adds": 164952
         },
         {
           "id": "12533",
           "name": "Jacory Croskey-Merritt",
-          "adds": 45477
+          "adds": 54657
+        },
+        {
+          "id": "5995",
+          "name": "Justice Hill",
+          "adds": 44541
+        },
+        {
+          "id": "4943",
+          "name": "Sam Darnold",
+          "adds": 42429
+        },
+        {
+          "id": "8111",
+          "name": "Cade Otton",
+          "adds": 41592
+        },
+        {
+          "id": "11628",
+          "name": "Marvin Harrison Jr.",
+          "adds": 40196
+        },
+        {
+          "id": "13294",
+          "name": "Makai Lemon",
+          "adds": 36344
+        },
+        {
+          "id": "SF",
+          "name": "SF",
+          "adds": 31998
+        },
+        {
+          "id": "6130",
+          "name": "Devin Singletary",
+          "adds": 29277
+        },
+        {
+          "id": "1264",
+          "name": "Justin Tucker",
+          "adds": 29118
+        },
+        {
+          "id": "TB",
+          "name": "TB",
+          "adds": 27205
+        },
+        {
+          "id": "13394",
+          "name": "Josh Cameron",
+          "adds": 25270
+        },
+        {
+          "id": "7567",
+          "name": "Kenny Gainwell",
+          "adds": 24728
+        },
+        {
+          "id": "4147",
+          "name": "Samaje Perine",
+          "adds": 22820
         }
       ]
     },
@@ -817,104 +817,104 @@
       ],
       "unrostered_trending_adds": [
         {
-          "id": "12773",
-          "name": "DJ Uiagalelei",
-          "adds": 207801
-        },
-        {
-          "id": "13394",
-          "name": "Josh Cameron",
-          "adds": 182578
-        },
-        {
-          "id": "4017",
-          "name": "Deshaun Watson",
-          "adds": 165496
+          "id": "12524",
+          "name": "Shedeur Sanders",
+          "adds": 226056
         },
         {
           "id": "9482",
           "name": "Michael Mayer",
-          "adds": 156528
+          "adds": 200556
         },
         {
-          "id": "11631",
-          "name": "Brian Thomas Jr.",
-          "adds": 133370
+          "id": "13285",
+          "name": "Malachi Fields",
+          "adds": 195750
         },
         {
           "id": "13322",
           "name": "Sam Roush",
-          "adds": 126854
-        },
-        {
-          "id": "9480",
-          "name": "Brenton Strange",
-          "adds": 123021
-        },
-        {
-          "id": "1373",
-          "name": "Geno Smith",
-          "adds": 81556
-        },
-        {
-          "id": "12496",
-          "name": "Tai Felton",
-          "adds": 78126
-        },
-        {
-          "id": "NE",
-          "name": "NE",
-          "adds": 78071
-        },
-        {
-          "id": "4177",
-          "name": "Mack Hollins",
-          "adds": 69654
-        },
-        {
-          "id": "10226",
-          "name": "Andrei Iosivas",
-          "adds": 62586
-        },
-        {
-          "id": "12540",
-          "name": "Chimere Dike",
-          "adds": 58770
-        },
-        {
-          "id": "13264",
-          "name": "Dohnte Meyers",
-          "adds": 57582
-        },
-        {
-          "id": "4147",
-          "name": "Samaje Perine",
-          "adds": 52172
-        },
-        {
-          "id": "11565",
-          "name": "J.J. McCarthy",
-          "adds": 50151
+          "adds": 191016
         },
         {
           "id": "11557",
           "name": "Joe Milton",
-          "adds": 49764
+          "adds": 176504
         },
         {
-          "id": "3214",
-          "name": "Hunter Henry",
-          "adds": 48294
+          "id": "6783",
+          "name": "Jerry Jeudy",
+          "adds": 164952
         },
         {
-          "id": "11625",
-          "name": "Adonai Mitchell",
-          "adds": 45768
+          "id": "12718",
+          "name": "Konata Mumpfield",
+          "adds": 54270
         },
         {
-          "id": "11603",
-          "name": "AJ Barner",
-          "adds": 44040
+          "id": "5995",
+          "name": "Justice Hill",
+          "adds": 44541
+        },
+        {
+          "id": "4943",
+          "name": "Sam Darnold",
+          "adds": 42429
+        },
+        {
+          "id": "8111",
+          "name": "Cade Otton",
+          "adds": 41592
+        },
+        {
+          "id": "13294",
+          "name": "Makai Lemon",
+          "adds": 36344
+        },
+        {
+          "id": "SF",
+          "name": "SF",
+          "adds": 31998
+        },
+        {
+          "id": "6130",
+          "name": "Devin Singletary",
+          "adds": 29277
+        },
+        {
+          "id": "1264",
+          "name": "Justin Tucker",
+          "adds": 29118
+        },
+        {
+          "id": "TB",
+          "name": "TB",
+          "adds": 27205
+        },
+        {
+          "id": "13394",
+          "name": "Josh Cameron",
+          "adds": 25270
+        },
+        {
+          "id": "7567",
+          "name": "Kenny Gainwell",
+          "adds": 24728
+        },
+        {
+          "id": "4147",
+          "name": "Samaje Perine",
+          "adds": 22820
+        },
+        {
+          "id": "10226",
+          "name": "Andrei Iosivas",
+          "adds": 22671
+        },
+        {
+          "id": "11834",
+          "name": "Devaughn Vele",
+          "adds": 22316
         }
       ]
     }
