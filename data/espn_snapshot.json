@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-04T19:49:16.858771+00:00",
+  "updated_at_utc": "2026-12-05T19:25:40.880249+00:00",
   "leagues": {
     "2026 Pop-a-Top": {
       "league_id": 820491,
@@ -726,7 +726,7 @@
               "player_id": 3916433,
               "name": "Jakobi Meyers",
               "lineup_slot_id": 20,
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "ACTIVE",
               "pro_team_id": 30,
               "default_position_id": 3
             }
@@ -751,7 +751,7 @@
               "player_id": 4379399,
               "name": "James Cook III",
               "lineup_slot_id": 2,
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "ACTIVE",
               "pro_team_id": 2,
               "default_position_id": 2
             },
@@ -1009,7 +1009,7 @@
               "player_id": 3929630,
               "name": "Saquon Barkley",
               "lineup_slot_id": 20,
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "ACTIVE",
               "pro_team_id": 21,
               "default_position_id": 2
             },
@@ -1041,7 +1041,7 @@
               "player_id": 4882093,
               "name": "Bhayshul Tuten",
               "lineup_slot_id": 20,
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "OUT",
               "pro_team_id": 30,
               "default_position_id": 2
             },
@@ -1049,7 +1049,7 @@
               "player_id": 5083076,
               "name": "Harold Fannin Jr.",
               "lineup_slot_id": 6,
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "ACTIVE",
               "pro_team_id": 5,
               "default_position_id": 4
             },
@@ -1113,7 +1113,7 @@
               "player_id": 4430539,
               "name": "Brenton Strange",
               "lineup_slot_id": 20,
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "OUT",
               "pro_team_id": 30,
               "default_position_id": 4
             }
@@ -1154,7 +1154,7 @@
               "player_id": 3915511,
               "name": "Joe Burrow",
               "lineup_slot_id": 0,
-              "injury_status": "ACTIVE",
+              "injury_status": "QUESTIONABLE",
               "pro_team_id": 4,
               "default_position_id": 1
             },
@@ -1170,7 +1170,7 @@
               "player_id": 4047650,
               "name": "DK Metcalf",
               "lineup_slot_id": 20,
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "ACTIVE",
               "pro_team_id": 23,
               "default_position_id": 3
             },
@@ -1226,7 +1226,7 @@
               "player_id": 4870653,
               "name": "KC Concepcion",
               "lineup_slot_id": 20,
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "ACTIVE",
               "pro_team_id": 5,
               "default_position_id": 3
             },
@@ -1234,7 +1234,7 @@
               "player_id": 4035538,
               "name": "David Montgomery",
               "lineup_slot_id": 2,
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "ACTIVE",
               "pro_team_id": 34,
               "default_position_id": 2
             },
@@ -1283,7 +1283,7 @@
               "player_id": 4696981,
               "name": "Cam Skattebo",
               "lineup_slot_id": 20,
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "OUT",
               "pro_team_id": 19,
               "default_position_id": 2
             },
@@ -1347,7 +1347,7 @@
               "player_id": 3126486,
               "name": "Deebo Samuel Sr.",
               "lineup_slot_id": 4,
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "OUT",
               "pro_team_id": 25,
               "default_position_id": 3
             },
@@ -1549,7 +1549,7 @@
               "player_id": 4432620,
               "name": "Parker Washington",
               "lineup_slot_id": 20,
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "OUT",
               "pro_team_id": 30,
               "default_position_id": 3
             },
@@ -2008,7 +2008,7 @@
               "player_id": 4379399,
               "name": "James Cook III",
               "lineup_slot_id": 2,
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "ACTIVE",
               "pro_team_id": 2,
               "default_position_id": 2
             },
@@ -2048,7 +2048,7 @@
               "player_id": 5083076,
               "name": "Harold Fannin Jr.",
               "lineup_slot_id": 6,
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "ACTIVE",
               "pro_team_id": 5,
               "default_position_id": 4
             },
@@ -2064,7 +2064,7 @@
               "player_id": 3916433,
               "name": "Jakobi Meyers",
               "lineup_slot_id": 4,
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "ACTIVE",
               "pro_team_id": 30,
               "default_position_id": 3
             },
@@ -2177,7 +2177,7 @@
               "player_id": 4882093,
               "name": "Bhayshul Tuten",
               "lineup_slot_id": 20,
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "OUT",
               "pro_team_id": 30,
               "default_position_id": 2
             },
@@ -2241,7 +2241,7 @@
               "player_id": 3126486,
               "name": "Deebo Samuel Sr.",
               "lineup_slot_id": 20,
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "OUT",
               "pro_team_id": 25,
               "default_position_id": 3
             },
@@ -2507,7 +2507,7 @@
               "player_id": 4430539,
               "name": "Brenton Strange",
               "lineup_slot_id": 20,
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "OUT",
               "pro_team_id": 30,
               "default_position_id": 4
             },
@@ -2628,7 +2628,7 @@
               "player_id": 4696981,
               "name": "Cam Skattebo",
               "lineup_slot_id": 20,
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "OUT",
               "pro_team_id": 19,
               "default_position_id": 2
             },
@@ -2644,7 +2644,7 @@
               "player_id": 4432620,
               "name": "Parker Washington",
               "lineup_slot_id": 20,
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "OUT",
               "pro_team_id": 30,
               "default_position_id": 3
             },
@@ -2845,7 +2845,7 @@
               "player_id": 4047650,
               "name": "DK Metcalf",
               "lineup_slot_id": 4,
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "ACTIVE",
               "pro_team_id": 23,
               "default_position_id": 3
             },
@@ -2998,7 +2998,7 @@
               "player_id": 4870653,
               "name": "KC Concepcion",
               "lineup_slot_id": 20,
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "ACTIVE",
               "pro_team_id": 5,
               "default_position_id": 3
             },
@@ -3055,7 +3055,7 @@
               "player_id": 3915511,
               "name": "Joe Burrow",
               "lineup_slot_id": 0,
-              "injury_status": "ACTIVE",
+              "injury_status": "QUESTIONABLE",
               "pro_team_id": 4,
               "default_position_id": 1
             },
@@ -3087,7 +3087,7 @@
               "player_id": 3121023,
               "name": "Dallas Goedert",
               "lineup_slot_id": 20,
-              "injury_status": "DOUBTFUL",
+              "injury_status": "OUT",
               "pro_team_id": 21,
               "default_position_id": 4
             },
@@ -3103,7 +3103,7 @@
               "player_id": 4366031,
               "name": "Tank Dell",
               "lineup_slot_id": 20,
-              "injury_status": "ACTIVE",
+              "injury_status": "QUESTIONABLE",
               "pro_team_id": 34,
               "default_position_id": 3
             },
@@ -3176,7 +3176,7 @@
               "player_id": 3929630,
               "name": "Saquon Barkley",
               "lineup_slot_id": 20,
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "ACTIVE",
               "pro_team_id": 21,
               "default_position_id": 2
             },
@@ -3353,7 +3353,7 @@
               "player_id": 4035538,
               "name": "David Montgomery",
               "lineup_slot_id": 20,
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "ACTIVE",
               "pro_team_id": 34,
               "default_position_id": 2
             },
