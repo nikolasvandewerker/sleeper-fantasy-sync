@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-05T19:25:40.175757+00:00",
+  "updated_at_utc": "2026-12-06T19:25:49.987822+00:00",
   "season": "2026",
   "week": 13,
   "leagues": {
@@ -181,8 +181,8 @@
           "slot": "RB"
         },
         {
-          "id": "5872",
-          "name": "Deebo Samuel Sr.",
+          "id": "5846",
+          "name": "DK Metcalf",
           "slot": "WR"
         },
         {
@@ -231,8 +231,8 @@
           "name": "Kirk Cousins"
         },
         {
-          "id": "5846",
-          "name": "DK Metcalf"
+          "id": "5872",
+          "name": "Deebo Samuel Sr."
         },
         {
           "id": "6801",
@@ -670,102 +670,102 @@
         {
           "id": "6130",
           "name": "Devin Singletary",
-          "adds": 1429884
+          "adds": 1278414
         },
         {
-          "id": "9506",
-          "name": "Sean Tucker",
-          "adds": 253359
+          "id": "11435",
+          "name": "Emanuel Wilson",
+          "adds": 1261674
         },
         {
-          "id": "8135",
-          "name": "Treylon Burks",
-          "adds": 140126
+          "id": "4039",
+          "name": "Cooper Kupp",
+          "adds": 286410
         },
         {
           "id": "11603",
           "name": "AJ Barner",
-          "adds": 124200
+          "adds": 238974
         },
         {
-          "id": "12499",
-          "name": "Elic Ayomanor",
-          "adds": 103692
+          "id": "9506",
+          "name": "Sean Tucker",
+          "adds": 225162
         },
         {
-          "id": "13322",
-          "name": "Sam Roush",
-          "adds": 102942
-        },
-        {
-          "id": "13285",
-          "name": "Malachi Fields",
-          "adds": 102460
-        },
-        {
-          "id": "11557",
-          "name": "Joe Milton",
-          "adds": 72864
-        },
-        {
-          "id": "7812",
-          "name": "Simi Fehoko",
-          "adds": 67288
-        },
-        {
-          "id": "2359",
-          "name": "Ameer Abdullah",
-          "adds": 60144
+          "id": "8135",
+          "name": "Treylon Burks",
+          "adds": 173096
         },
         {
           "id": "6783",
           "name": "Jerry Jeudy",
-          "adds": 59670
-        },
-        {
-          "id": "7553",
-          "name": "Kyle Pitts Sr.",
-          "adds": 58961
-        },
-        {
-          "id": "9756",
-          "name": "Jordan Addison",
-          "adds": 55890
+          "adds": 146880
         },
         {
           "id": "12492",
           "name": "Pat Bryant",
-          "adds": 54008
+          "adds": 139480
         },
         {
-          "id": "9225",
-          "name": "Tank Bigsby",
-          "adds": 51793
+          "id": "13322",
+          "name": "Sam Roush",
+          "adds": 131929
         },
         {
-          "id": "12524",
-          "name": "Shedeur Sanders",
-          "adds": 50512
+          "id": "11557",
+          "name": "Joe Milton",
+          "adds": 110036
         },
         {
-          "id": "12502",
-          "name": "Gunnar Helm",
-          "adds": 48790
+          "id": "2359",
+          "name": "Ameer Abdullah",
+          "adds": 108711
         },
         {
-          "id": "4943",
-          "name": "Sam Darnold",
-          "adds": 47481
+          "id": "13545",
+          "name": "Trey Smack",
+          "adds": 107632
+        },
+        {
+          "id": "9756",
+          "name": "Jordan Addison",
+          "adds": 103284
+        },
+        {
+          "id": "WAS",
+          "name": "WAS",
+          "adds": 100597
+        },
+        {
+          "id": "7812",
+          "name": "Simi Fehoko",
+          "adds": 96840
+        },
+        {
+          "id": "7553",
+          "name": "Kyle Pitts Sr.",
+          "adds": 89929
+        },
+        {
+          "id": "2747",
+          "name": "Jason Myers",
+          "adds": 86675
+        },
+        {
+          "id": "13285",
+          "name": "Malachi Fields",
+          "adds": 81465
         },
         {
           "id": "13299",
           "name": "Nate Boerkircher",
-          "adds": 41664
+          "adds": 80368
         },
         {
-          "id": "11562",
-          "name": "Spencer Rattler",
-          "adds": 40000
+          "id": "12502",
+          "name": "Gunnar Helm",
+          "adds": 75376
         }
       ]
     },
@@ -908,6 +908,56 @@
           "status": "complete",
           "type": "free_agent",
           "metadata": null,
+          "created": 1796567682856,
+          "settings": null,
+          "leg": 13,
+          "draft_picks": [],
+          "creator": "1018776486419009536",
+          "transaction_id": "1435312528258252800",
+          "adds": {
+            "6130": 5
+          },
+          "drops": {
+            "13296": 5
+          },
+          "consenter_ids": [
+            5
+          ],
+          "roster_ids": [
+            5
+          ],
+          "status_updated": 1796567682856,
+          "waiver_budget": []
+        },
+        {
+          "status": "complete",
+          "type": "free_agent",
+          "metadata": null,
+          "created": 1796504517009,
+          "settings": null,
+          "leg": 13,
+          "draft_picks": [],
+          "creator": "868144062836936704",
+          "transaction_id": "1435047591497719808",
+          "adds": {
+            "11646": 6
+          },
+          "drops": {
+            "5872": 6
+          },
+          "consenter_ids": [
+            6
+          ],
+          "roster_ids": [
+            6
+          ],
+          "status_updated": 1796504517009,
+          "waiver_budget": []
+        },
+        {
+          "status": "complete",
+          "type": "free_agent",
+          "metadata": null,
           "created": 1796267136840,
           "settings": null,
           "leg": 13,
@@ -917,12 +967,12 @@
           "adds": {
             "12514": 2
           },
-          "consenter_ids": [
-            2
-          ],
           "drops": {
             "13298": 2
           },
+          "consenter_ids": [
+            2
+          ],
           "roster_ids": [
             2
           ],
@@ -942,12 +992,12 @@
           "adds": {
             "13298": 2
           },
-          "consenter_ids": [
-            2
-          ],
           "drops": {
             "13281": 2
           },
+          "consenter_ids": [
+            2
+          ],
           "roster_ids": [
             2
           ],
@@ -967,12 +1017,12 @@
           "adds": {
             "4943": 2
           },
-          "consenter_ids": [
-            2
-          ],
           "drops": {
             "SEA": 2
           },
+          "consenter_ids": [
+            2
+          ],
           "roster_ids": [
             2
           ],
@@ -992,12 +1042,12 @@
           "adds": {
             "BUF": 2
           },
-          "consenter_ids": [
-            2
-          ],
           "drops": {
             "JAX": 2
           },
+          "consenter_ids": [
+            2
+          ],
           "roster_ids": [
             2
           ],
@@ -1017,12 +1067,12 @@
           "adds": {
             "13322": 2
           },
-          "consenter_ids": [
-            2
-          ],
           "drops": {
             "421": 2
           },
+          "consenter_ids": [
+            2
+          ],
           "roster_ids": [
             2
           ],
@@ -1042,12 +1092,12 @@
           "adds": {
             "4147": 6
           },
-          "consenter_ids": [
-            6
-          ],
           "drops": {
             "8134": 6
           },
+          "consenter_ids": [
+            6
+          ],
           "roster_ids": [
             6
           ],
@@ -1067,12 +1117,12 @@
           "adds": {
             "SF": 6
           },
-          "consenter_ids": [
-            6
-          ],
           "drops": {
             "CHI": 6
           },
+          "consenter_ids": [
+            6
+          ],
           "roster_ids": [
             6
           ],
@@ -1092,12 +1142,12 @@
           "adds": {
             "13285": 10
           },
-          "consenter_ids": [
-            10
-          ],
           "drops": {
             "12491": 10
           },
+          "consenter_ids": [
+            10
+          ],
           "roster_ids": [
             10
           ],
@@ -1117,12 +1167,12 @@
           "adds": {
             "12524": 10
           },
-          "consenter_ids": [
-            10
-          ],
           "drops": {
             "12517": 10
           },
+          "consenter_ids": [
+            10
+          ],
           "roster_ids": [
             10
           ],
@@ -1132,104 +1182,104 @@
       ],
       "unrostered_trending_adds": [
         {
-          "id": "6130",
-          "name": "Devin Singletary",
-          "adds": 1429884
+          "id": "11435",
+          "name": "Emanuel Wilson",
+          "adds": 1261674
         },
         {
-          "id": "9506",
-          "name": "Sean Tucker",
-          "adds": 253359
-        },
-        {
-          "id": "8135",
-          "name": "Treylon Burks",
-          "adds": 140126
+          "id": "4039",
+          "name": "Cooper Kupp",
+          "adds": 286410
         },
         {
           "id": "11603",
           "name": "AJ Barner",
-          "adds": 124200
+          "adds": 238974
         },
         {
-          "id": "12499",
-          "name": "Elic Ayomanor",
-          "adds": 103692
+          "id": "9506",
+          "name": "Sean Tucker",
+          "adds": 225162
         },
         {
-          "id": "11834",
-          "name": "Devaughn Vele",
-          "adds": 86058
-        },
-        {
-          "id": "11557",
-          "name": "Joe Milton",
-          "adds": 72864
-        },
-        {
-          "id": "7812",
-          "name": "Simi Fehoko",
-          "adds": 67288
-        },
-        {
-          "id": "2359",
-          "name": "Ameer Abdullah",
-          "adds": 60144
+          "id": "8135",
+          "name": "Treylon Burks",
+          "adds": 173096
         },
         {
           "id": "6783",
           "name": "Jerry Jeudy",
-          "adds": 59670
-        },
-        {
-          "id": "9756",
-          "name": "Jordan Addison",
-          "adds": 55890
-        },
-        {
-          "id": "12492",
-          "name": "Pat Bryant",
-          "adds": 54008
-        },
-        {
-          "id": "9225",
-          "name": "Tank Bigsby",
-          "adds": 51793
-        },
-        {
-          "id": "12502",
-          "name": "Gunnar Helm",
-          "adds": 48790
+          "adds": 146880
         },
         {
           "id": "8121",
           "name": "Romeo Doubs",
-          "adds": 44312
+          "adds": 143128
         },
         {
-          "id": "13299",
-          "name": "Nate Boerkircher",
-          "adds": 41664
+          "id": "11834",
+          "name": "Devaughn Vele",
+          "adds": 143066
         },
         {
-          "id": "11562",
-          "name": "Spencer Rattler",
-          "adds": 40000
+          "id": "12492",
+          "name": "Pat Bryant",
+          "adds": 139480
         },
         {
-          "id": "WAS",
-          "name": "WAS",
-          "adds": 38528
+          "id": "11557",
+          "name": "Joe Milton",
+          "adds": 110036
+        },
+        {
+          "id": "2359",
+          "name": "Ameer Abdullah",
+          "adds": 108711
         },
         {
           "id": "13545",
           "name": "Trey Smack",
-          "adds": 35424
+          "adds": 107632
         },
         {
-          "id": "13394",
-          "name": "Josh Cameron",
-          "adds": 34906
+          "id": "9756",
+          "name": "Jordan Addison",
+          "adds": 103284
+        },
+        {
+          "id": "WAS",
+          "name": "WAS",
+          "adds": 100597
+        },
+        {
+          "id": "7812",
+          "name": "Simi Fehoko",
+          "adds": 96840
+        },
+        {
+          "id": "2747",
+          "name": "Jason Myers",
+          "adds": 86675
+        },
+        {
+          "id": "13299",
+          "name": "Nate Boerkircher",
+          "adds": 80368
+        },
+        {
+          "id": "12502",
+          "name": "Gunnar Helm",
+          "adds": 75376
+        },
+        {
+          "id": "12499",
+          "name": "Elic Ayomanor",
+          "adds": 73652
+        },
+        {
+          "id": "4663",
+          "name": "Austin Ekeler",
+          "adds": 73156
         }
       ]
     }
