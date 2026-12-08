@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-06T19:25:51.116277+00:00",
+  "updated_at_utc": "2026-12-08T00:39:02.131410+00:00",
   "leagues": {
     "2026 Pop-a-Top": {
       "league_id": 820491,
@@ -412,7 +412,7 @@
               "player_id": 3055899,
               "name": "Harrison Butker",
               "lineup_slot_id": 20,
-              "injury_status": "OUT",
+              "injury_status": "ACTIVE",
               "pro_team_id": 12,
               "default_position_id": 5
             },
@@ -485,7 +485,7 @@
               "player_id": 4429795,
               "name": "Jahmyr Gibbs",
               "lineup_slot_id": 2,
-              "injury_status": "ACTIVE",
+              "injury_status": "QUESTIONABLE",
               "pro_team_id": 8,
               "default_position_id": 2
             },
@@ -565,7 +565,7 @@
               "player_id": 4361411,
               "name": "Pat Freiermuth",
               "lineup_slot_id": 6,
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "ACTIVE",
               "pro_team_id": 23,
               "default_position_id": 4
             },
@@ -766,15 +766,15 @@
             {
               "player_id": 4241478,
               "name": "DeVonta Smith",
-              "lineup_slot_id": 20,
-              "injury_status": "QUESTIONABLE",
+              "lineup_slot_id": 4,
+              "injury_status": "ACTIVE",
               "pro_team_id": 21,
               "default_position_id": 3
             },
             {
               "player_id": 3915416,
               "name": "DJ Moore",
-              "lineup_slot_id": 4,
+              "lineup_slot_id": 20,
               "injury_status": "ACTIVE",
               "pro_team_id": 2,
               "default_position_id": 3
@@ -920,7 +920,7 @@
               "player_id": 4431611,
               "name": "Caleb Williams",
               "lineup_slot_id": 0,
-              "injury_status": "ACTIVE",
+              "injury_status": "QUESTIONABLE",
               "pro_team_id": 3,
               "default_position_id": 1
             },
@@ -1025,7 +1025,7 @@
               "player_id": 4430737,
               "name": "Kyren Williams",
               "lineup_slot_id": 3,
-              "injury_status": "ACTIVE",
+              "injury_status": "QUESTIONABLE",
               "pro_team_id": 14,
               "default_position_id": 2
             },
@@ -1105,7 +1105,7 @@
               "player_id": 4711533,
               "name": "Ollie Gordon II",
               "lineup_slot_id": 2,
-              "injury_status": "ACTIVE",
+              "injury_status": "QUESTIONABLE",
               "pro_team_id": 15,
               "default_position_id": 2
             },
@@ -2153,7 +2153,7 @@
               "player_id": 4429795,
               "name": "Jahmyr Gibbs",
               "lineup_slot_id": 3,
-              "injury_status": "ACTIVE",
+              "injury_status": "QUESTIONABLE",
               "pro_team_id": 8,
               "default_position_id": 2
             },
@@ -2370,7 +2370,7 @@
               "player_id": 4427095,
               "name": "DeMario Douglas",
               "lineup_slot_id": 20,
-              "injury_status": "ACTIVE",
+              "injury_status": "QUESTIONABLE",
               "pro_team_id": 17,
               "default_position_id": 3
             },
@@ -2378,7 +2378,7 @@
               "player_id": 4361411,
               "name": "Pat Freiermuth",
               "lineup_slot_id": 20,
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "ACTIVE",
               "pro_team_id": 23,
               "default_position_id": 4
             },
@@ -2467,7 +2467,7 @@
               "player_id": 4430737,
               "name": "Kyren Williams",
               "lineup_slot_id": 2,
-              "injury_status": "ACTIVE",
+              "injury_status": "QUESTIONABLE",
               "pro_team_id": 14,
               "default_position_id": 2
             },
@@ -2552,14 +2552,6 @@
               "default_position_id": 1
             },
             {
-              "player_id": 4685512,
-              "name": "Jadarian Price",
-              "lineup_slot_id": 3,
-              "injury_status": "OUT",
-              "pro_team_id": 26,
-              "default_position_id": 2
-            },
-            {
               "player_id": 4879194,
               "name": "Josh Cameron",
               "lineup_slot_id": 20,
@@ -2574,6 +2566,14 @@
               "injury_status": null,
               "pro_team_id": 21,
               "default_position_id": 16
+            },
+            {
+              "player_id": 4887558,
+              "name": "Emanuel Wilson",
+              "lineup_slot_id": 3,
+              "injury_status": "ACTIVE",
+              "pro_team_id": 26,
+              "default_position_id": 2
             }
           ]
         },
@@ -2612,7 +2612,7 @@
               "player_id": 4241478,
               "name": "DeVonta Smith",
               "lineup_slot_id": 3,
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "ACTIVE",
               "pro_team_id": 21,
               "default_position_id": 3
             },
@@ -3103,7 +3103,7 @@
               "player_id": 4366031,
               "name": "Tank Dell",
               "lineup_slot_id": 20,
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "ACTIVE",
               "pro_team_id": 34,
               "default_position_id": 3
             },
@@ -3280,7 +3280,7 @@
               "player_id": 4711533,
               "name": "Ollie Gordon II",
               "lineup_slot_id": 3,
-              "injury_status": "ACTIVE",
+              "injury_status": "QUESTIONABLE",
               "pro_team_id": 15,
               "default_position_id": 2
             },
@@ -3288,7 +3288,7 @@
               "player_id": 4431611,
               "name": "Caleb Williams",
               "lineup_slot_id": 20,
-              "injury_status": "ACTIVE",
+              "injury_status": "QUESTIONABLE",
               "pro_team_id": 3,
               "default_position_id": 1
             },
