@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-08T22:30:32.325665+00:00",
+  "updated_at_utc": "2026-12-10T01:37:47.583691+00:00",
   "season": "2026",
   "week": 14,
   "leagues": {
@@ -201,8 +201,8 @@
           "slot": "TE"
         },
         {
-          "id": "10219",
-          "name": "Chris Rodriguez Jr.",
+          "id": "0",
+          "name": null,
           "slot": "FLEX"
         },
         {
@@ -225,6 +225,10 @@
         {
           "id": "11566",
           "name": "Jayden Daniels"
+        },
+        {
+          "id": "11603",
+          "name": "AJ Barner"
         },
         {
           "id": "11604",
@@ -252,104 +256,104 @@
       "recent_transactions": [],
       "unrostered_trending_adds": [
         {
-          "id": "12492",
-          "name": "Pat Bryant",
-          "adds": 1404080
-        },
-        {
           "id": "11729",
           "name": "Sione Vaki",
-          "adds": 1328089
+          "adds": 1738254
         },
         {
           "id": "CLE",
           "name": "CLE",
-          "adds": 915229
+          "adds": 1115191
+        },
+        {
+          "id": "12492",
+          "name": "Pat Bryant",
+          "adds": 977840
         },
         {
           "id": "12524",
           "name": "Shedeur Sanders",
-          "adds": 519360
+          "adds": 517584
         },
         {
           "id": "6083",
           "name": "Matt Gay",
-          "adds": 379675
-        },
-        {
-          "id": "11435",
-          "name": "Emanuel Wilson",
-          "adds": 321372
-        },
-        {
-          "id": "2505",
-          "name": "Darren Waller",
-          "adds": 308844
+          "adds": 508205
         },
         {
           "id": "11579",
           "name": "Audric Estime",
-          "adds": 303804
+          "adds": 495249
         },
         {
-          "id": "13269",
-          "name": "Fernando Mendoza",
-          "adds": 267784
-        },
-        {
-          "id": "8205",
-          "name": "Isiah Pacheco",
-          "adds": 210896
+          "id": "2505",
+          "name": "Darren Waller",
+          "adds": 478710
         },
         {
           "id": "LV",
           "name": "LV",
-          "adds": 200100
+          "adds": 407346
         },
         {
-          "id": "11603",
-          "name": "AJ Barner",
-          "adds": 171174
+          "id": "13269",
+          "name": "Fernando Mendoza",
+          "adds": 404928
         },
         {
-          "id": "CHI",
-          "name": "CHI",
-          "adds": 146209
+          "id": "11435",
+          "name": "Emanuel Wilson",
+          "adds": 396612
+        },
+        {
+          "id": "8205",
+          "name": "Isiah Pacheco",
+          "adds": 385896
         },
         {
           "id": "13421",
           "name": "Eli Raridon",
-          "adds": 135457
-        },
-        {
-          "id": "1264",
-          "name": "Justin Tucker",
-          "adds": 103506
+          "adds": 206465
         },
         {
           "id": "2020",
           "name": "Cairo Santos",
-          "adds": 102781
+          "adds": 196357
         },
         {
-          "id": "9228",
-          "name": "Bryce Young",
-          "adds": 99296
-        },
-        {
-          "id": "9482",
-          "name": "Michael Mayer",
-          "adds": 98496
-        },
-        {
-          "id": "5995",
-          "name": "Justice Hill",
-          "adds": 87993
+          "id": "9756",
+          "name": "Jordan Addison",
+          "adds": 191025
         },
         {
           "id": "9480",
           "name": "Brenton Strange",
-          "adds": 86805
+          "adds": 173574
+        },
+        {
+          "id": "12520",
+          "name": "Xavier Restrepo",
+          "adds": 161900
+        },
+        {
+          "id": "1264",
+          "name": "Justin Tucker",
+          "adds": 152244
+        },
+        {
+          "id": "13276",
+          "name": "Omar Cooper Jr.",
+          "adds": 147632
+        },
+        {
+          "id": "9482",
+          "name": "Michael Mayer",
+          "adds": 113256
+        },
+        {
+          "id": "13296",
+          "name": "Caleb Douglas",
+          "adds": 108296
         }
       ]
     },
@@ -492,6 +496,52 @@
           "status": "complete",
           "type": "free_agent",
           "metadata": null,
+          "created": 1796776862151,
+          "settings": null,
+          "leg": 14,
+          "draft_picks": [],
+          "creator": "1018776486419009536",
+          "transaction_id": "1436189889811996672",
+          "adds": {
+            "12534": 5
+          },
+          "drops": null,
+          "consenter_ids": [
+            5
+          ],
+          "roster_ids": [
+            5
+          ],
+          "status_updated": 1796776862151,
+          "waiver_budget": []
+        },
+        {
+          "status": "complete",
+          "type": "free_agent",
+          "metadata": null,
+          "created": 1796776826946,
+          "settings": null,
+          "leg": 14,
+          "draft_picks": [],
+          "creator": "1018776486419009536",
+          "transaction_id": "1436189742155714560",
+          "adds": null,
+          "drops": {
+            "6130": 5
+          },
+          "consenter_ids": [
+            5
+          ],
+          "roster_ids": [
+            5
+          ],
+          "status_updated": 1796776826946,
+          "waiver_budget": []
+        },
+        {
+          "status": "complete",
+          "type": "free_agent",
+          "metadata": null,
           "created": 1796759768744,
           "settings": null,
           "leg": 14,
@@ -501,12 +551,12 @@
           "adds": {
             "CHI": 8
           },
-          "consenter_ids": [
-            8
-          ],
           "drops": {
             "CLE": 8
           },
+          "consenter_ids": [
+            8
+          ],
           "roster_ids": [
             8
           ],
@@ -526,12 +576,12 @@
           "adds": {
             "12185": 8
           },
-          "consenter_ids": [
-            8
-          ],
           "drops": {
             "6650": 8
           },
+          "consenter_ids": [
+            8
+          ],
           "roster_ids": [
             8
           ],
@@ -541,104 +591,104 @@
       ],
       "unrostered_trending_adds": [
         {
-          "id": "12492",
-          "name": "Pat Bryant",
-          "adds": 1404080
-        },
-        {
           "id": "11729",
           "name": "Sione Vaki",
-          "adds": 1328089
+          "adds": 1738254
         },
         {
           "id": "CLE",
           "name": "CLE",
-          "adds": 915229
+          "adds": 1115191
         },
         {
-          "id": "11435",
-          "name": "Emanuel Wilson",
-          "adds": 321372
+          "id": "12492",
+          "name": "Pat Bryant",
+          "adds": 977840
         },
         {
           "id": "11579",
           "name": "Audric Estime",
-          "adds": 303804
-        },
-        {
-          "id": "13269",
-          "name": "Fernando Mendoza",
-          "adds": 267784
-        },
-        {
-          "id": "8205",
-          "name": "Isiah Pacheco",
-          "adds": 210896
+          "adds": 495249
         },
         {
           "id": "LV",
           "name": "LV",
-          "adds": 200100
+          "adds": 407346
         },
         {
-          "id": "11603",
-          "name": "AJ Barner",
-          "adds": 171174
+          "id": "13269",
+          "name": "Fernando Mendoza",
+          "adds": 404928
         },
         {
-          "id": "13421",
-          "name": "Eli Raridon",
-          "adds": 135457
+          "id": "11435",
+          "name": "Emanuel Wilson",
+          "adds": 396612
         },
         {
-          "id": "SEA",
-          "name": "SEA",
-          "adds": 114292
-        },
-        {
-          "id": "11834",
-          "name": "Devaughn Vele",
-          "adds": 114219
+          "id": "8205",
+          "name": "Isiah Pacheco",
+          "adds": 385896
         },
         {
           "id": "JAX",
           "name": "JAX",
-          "adds": 106014
+          "adds": 249756
         },
         {
-          "id": "1264",
-          "name": "Justin Tucker",
-          "adds": 103506
+          "id": "13421",
+          "name": "Eli Raridon",
+          "adds": 206465
         },
         {
           "id": "2020",
           "name": "Cairo Santos",
-          "adds": 102781
+          "adds": 196357
         },
         {
-          "id": "9228",
-          "name": "Bryce Young",
-          "adds": 99296
-        },
-        {
-          "id": "9482",
-          "name": "Michael Mayer",
-          "adds": 98496
-        },
-        {
-          "id": "5995",
-          "name": "Justice Hill",
-          "adds": 87993
+          "id": "9756",
+          "name": "Jordan Addison",
+          "adds": 191025
         },
         {
           "id": "9480",
           "name": "Brenton Strange",
-          "adds": 86805
+          "adds": 173574
         },
         {
-          "id": "8111",
-          "name": "Cade Otton",
-          "adds": 78162
+          "id": "12520",
+          "name": "Xavier Restrepo",
+          "adds": 161900
+        },
+        {
+          "id": "SEA",
+          "name": "SEA",
+          "adds": 159108
+        },
+        {
+          "id": "12718",
+          "name": "Konata Mumpfield",
+          "adds": 153144
+        },
+        {
+          "id": "1264",
+          "name": "Justin Tucker",
+          "adds": 152244
+        },
+        {
+          "id": "13276",
+          "name": "Omar Cooper Jr.",
+          "adds": 147632
+        },
+        {
+          "id": "11834",
+          "name": "Devaughn Vele",
+          "adds": 142877
+        },
+        {
+          "id": "11603",
+          "name": "AJ Barner",
+          "adds": 119052
         }
       ]
     }
