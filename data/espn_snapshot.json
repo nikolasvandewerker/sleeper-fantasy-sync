@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-12T04:23:34.219076+00:00",
+  "updated_at_utc": "2026-12-13T03:04:39.777883+00:00",
   "leagues": {
     "2026 Pop-a-Top": {
       "league_id": 820491,
@@ -726,7 +726,7 @@
               "player_id": 3916433,
               "name": "Jakobi Meyers",
               "lineup_slot_id": 20,
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "ACTIVE",
               "pro_team_id": 30,
               "default_position_id": 3
             }
@@ -1419,7 +1419,7 @@
             {
               "player_id": 3953687,
               "name": "Brandon Aubrey",
-              "lineup_slot_id": 17,
+              "lineup_slot_id": 20,
               "injury_status": "ACTIVE",
               "pro_team_id": 6,
               "default_position_id": 5
@@ -1499,7 +1499,7 @@
             {
               "player_id": 2473037,
               "name": "Jason Myers",
-              "lineup_slot_id": 20,
+              "lineup_slot_id": 17,
               "injury_status": "ACTIVE",
               "pro_team_id": 26,
               "default_position_id": 5
@@ -1549,7 +1549,7 @@
               "player_id": 4432620,
               "name": "Parker Washington",
               "lineup_slot_id": 20,
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "OUT",
               "pro_team_id": 30,
               "default_position_id": 3
             },
@@ -2064,7 +2064,7 @@
               "player_id": 3916433,
               "name": "Jakobi Meyers",
               "lineup_slot_id": 20,
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "ACTIVE",
               "pro_team_id": 30,
               "default_position_id": 3
             },
@@ -2644,7 +2644,7 @@
               "player_id": 4432620,
               "name": "Parker Washington",
               "lineup_slot_id": 20,
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "OUT",
               "pro_team_id": 30,
               "default_position_id": 3
             },
