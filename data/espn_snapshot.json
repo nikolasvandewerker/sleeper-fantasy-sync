@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2026-12-14T02:34:18.876483+00:00",
+  "updated_at_utc": "2026-12-15T08:49:01.051424+00:00",
   "leagues": {
     "2026 Pop-a-Top": {
       "league_id": 820491,
       "league_name": "2026 Pop-a-Top",
       "season": 2026,
-      "week": 14,
+      "week": 15,
       "team_count": 10,
       "lineup_slot_counts": {
         "0": 1,
@@ -349,7 +349,7 @@
           "team_id": 1,
           "record": {
             "wins": 10,
-            "losses": 3
+            "losses": 4
           },
           "roster": [
             {
@@ -412,7 +412,7 @@
               "player_id": 3055899,
               "name": "Harrison Butker",
               "lineup_slot_id": 20,
-              "injury_status": "OUT",
+              "injury_status": "ACTIVE",
               "pro_team_id": 12,
               "default_position_id": 5
             },
@@ -477,7 +477,7 @@
         {
           "team_id": 3,
           "record": {
-            "wins": 5,
+            "wins": 6,
             "losses": 8
           },
           "roster": [
@@ -597,7 +597,7 @@
               "player_id": 4360310,
               "name": "Trevor Lawrence",
               "lineup_slot_id": 20,
-              "injury_status": "ACTIVE",
+              "injury_status": "QUESTIONABLE",
               "pro_team_id": 30,
               "default_position_id": 1
             }
@@ -606,7 +606,7 @@
         {
           "team_id": 4,
           "record": {
-            "wins": 4,
+            "wins": 5,
             "losses": 9
           },
           "roster": [
@@ -638,7 +638,7 @@
               "player_id": 4572680,
               "name": "Tucker Kraft",
               "lineup_slot_id": 20,
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "OUT",
               "pro_team_id": 9,
               "default_position_id": 4
             },
@@ -654,7 +654,7 @@
               "player_id": 16737,
               "name": "Mike Evans",
               "lineup_slot_id": 4,
-              "injury_status": "ACTIVE",
+              "injury_status": "QUESTIONABLE",
               "pro_team_id": 25,
               "default_position_id": 3
             },
@@ -736,7 +736,7 @@
           "team_id": 6,
           "record": {
             "wins": 8,
-            "losses": 5
+            "losses": 6
           },
           "roster": [
             {
@@ -864,7 +864,7 @@
         {
           "team_id": 7,
           "record": {
-            "wins": 7,
+            "wins": 8,
             "losses": 6
           },
           "roster": [
@@ -994,7 +994,7 @@
           "team_id": 8,
           "record": {
             "wins": 2,
-            "losses": 11
+            "losses": 12
           },
           "roster": [
             {
@@ -1041,7 +1041,7 @@
               "player_id": 4882093,
               "name": "Bhayshul Tuten",
               "lineup_slot_id": 20,
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "ACTIVE",
               "pro_team_id": 30,
               "default_position_id": 2
             },
@@ -1123,7 +1123,7 @@
           "team_id": 9,
           "record": {
             "wins": 7,
-            "losses": 6
+            "losses": 7
           },
           "roster": [
             {
@@ -1251,7 +1251,7 @@
         {
           "team_id": 13,
           "record": {
-            "wins": 8,
+            "wins": 9,
             "losses": 5
           },
           "roster": [
@@ -1331,7 +1331,7 @@
               "player_id": 3126486,
               "name": "Deebo Samuel Sr.",
               "lineup_slot_id": 4,
-              "injury_status": "ACTIVE",
+              "injury_status": "QUESTIONABLE",
               "pro_team_id": 25,
               "default_position_id": 3
             },
@@ -1381,7 +1381,7 @@
           "team_id": 14,
           "record": {
             "wins": 8,
-            "losses": 5
+            "losses": 6
           },
           "roster": [
             {
@@ -1411,7 +1411,7 @@
             {
               "player_id": 3953687,
               "name": "Brandon Aubrey",
-              "lineup_slot_id": 20,
+              "lineup_slot_id": 17,
               "injury_status": "ACTIVE",
               "pro_team_id": 6,
               "default_position_id": 5
@@ -1491,7 +1491,7 @@
             {
               "player_id": 2473037,
               "name": "Jason Myers",
-              "lineup_slot_id": 17,
+              "lineup_slot_id": 20,
               "injury_status": "ACTIVE",
               "pro_team_id": 26,
               "default_position_id": 5
@@ -1509,7 +1509,7 @@
         {
           "team_id": 15,
           "record": {
-            "wins": 6,
+            "wins": 7,
             "losses": 7
           },
           "roster": [
@@ -1641,7 +1641,7 @@
       "league_id": 415719,
       "league_name": "MUDCATS",
       "season": 2026,
-      "week": 14,
+      "week": 15,
       "team_count": 10,
       "lineup_slot_counts": {
         "0": 1,
@@ -2001,7 +2001,7 @@
           "team_id": 1,
           "record": {
             "wins": 9,
-            "losses": 4
+            "losses": 5
           },
           "roster": [
             {
@@ -2145,14 +2145,14 @@
         {
           "team_id": 2,
           "record": {
-            "wins": 8,
+            "wins": 9,
             "losses": 5
           },
           "roster": [
             {
               "player_id": 4429795,
               "name": "Jahmyr Gibbs",
-              "lineup_slot_id": 20,
+              "lineup_slot_id": 3,
               "injury_status": "OUT",
               "pro_team_id": 8,
               "default_position_id": 2
@@ -2160,7 +2160,7 @@
             {
               "player_id": 4890973,
               "name": "Ashton Jeanty",
-              "lineup_slot_id": 3,
+              "lineup_slot_id": 20,
               "injury_status": "ACTIVE",
               "pro_team_id": 13,
               "default_position_id": 2
@@ -2177,14 +2177,14 @@
               "player_id": 4882093,
               "name": "Bhayshul Tuten",
               "lineup_slot_id": 20,
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "ACTIVE",
               "pro_team_id": 30,
               "default_position_id": 2
             },
             {
               "player_id": 4685278,
               "name": "Luther Burden III",
-              "lineup_slot_id": 4,
+              "lineup_slot_id": 20,
               "injury_status": "ACTIVE",
               "pro_team_id": 3,
               "default_position_id": 3
@@ -2193,7 +2193,7 @@
               "player_id": 16737,
               "name": "Mike Evans",
               "lineup_slot_id": 4,
-              "injury_status": "ACTIVE",
+              "injury_status": "QUESTIONABLE",
               "pro_team_id": 25,
               "default_position_id": 3
             },
@@ -2224,7 +2224,7 @@
             {
               "player_id": 3915416,
               "name": "DJ Moore",
-              "lineup_slot_id": 20,
+              "lineup_slot_id": 4,
               "injury_status": "ACTIVE",
               "pro_team_id": 2,
               "default_position_id": 3
@@ -2241,7 +2241,7 @@
               "player_id": 3126486,
               "name": "Deebo Samuel Sr.",
               "lineup_slot_id": 20,
-              "injury_status": "ACTIVE",
+              "injury_status": "QUESTIONABLE",
               "pro_team_id": 25,
               "default_position_id": 3
             },
@@ -2290,7 +2290,7 @@
         {
           "team_id": 3,
           "record": {
-            "wins": 3,
+            "wins": 4,
             "losses": 10
           },
           "roster": [
@@ -2338,7 +2338,7 @@
               "player_id": 4360310,
               "name": "Trevor Lawrence",
               "lineup_slot_id": 20,
-              "injury_status": "ACTIVE",
+              "injury_status": "QUESTIONABLE",
               "pro_team_id": 30,
               "default_position_id": 1
             },
@@ -2580,7 +2580,7 @@
         {
           "team_id": 6,
           "record": {
-            "wins": 7,
+            "wins": 8,
             "losses": 6
           },
           "roster": [
@@ -2716,7 +2716,7 @@
               "player_id": 4362619,
               "name": "Chris Rodriguez Jr.",
               "lineup_slot_id": 20,
-              "injury_status": "ACTIVE",
+              "injury_status": "OUT",
               "pro_team_id": 30,
               "default_position_id": 2
             }
@@ -2726,7 +2726,7 @@
           "team_id": 7,
           "record": {
             "wins": 4,
-            "losses": 9
+            "losses": 10
           },
           "roster": [
             {
@@ -2870,7 +2870,7 @@
         {
           "team_id": 8,
           "record": {
-            "wins": 8,
+            "wins": 9,
             "losses": 5
           },
           "roster": [
@@ -2934,7 +2934,7 @@
               "player_id": 4572680,
               "name": "Tucker Kraft",
               "lineup_slot_id": 20,
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "OUT",
               "pro_team_id": 9,
               "default_position_id": 4
             },
@@ -3161,7 +3161,7 @@
           "team_id": 10,
           "record": {
             "wins": 4,
-            "losses": 9
+            "losses": 10
           },
           "roster": [
             {
@@ -3306,7 +3306,7 @@
           "team_id": 11,
           "record": {
             "wins": 6,
-            "losses": 7
+            "losses": 8
           },
           "roster": [
             {
