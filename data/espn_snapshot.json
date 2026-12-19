@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-18T16:51:31.734971+00:00",
+  "updated_at_utc": "2026-12-19T15:58:10.622162+00:00",
   "leagues": {
     "2026 Pop-a-Top": {
       "league_id": 820491,
@@ -485,7 +485,7 @@
               "player_id": 4429795,
               "name": "Jahmyr Gibbs",
               "lineup_slot_id": 3,
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "ACTIVE",
               "pro_team_id": 8,
               "default_position_id": 2
             },
@@ -831,7 +831,7 @@
               "player_id": 4360248,
               "name": "Kyle Pitts Sr.",
               "lineup_slot_id": 20,
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "ACTIVE",
               "pro_team_id": 1,
               "default_position_id": 4
             },
@@ -928,7 +928,7 @@
               "player_id": 4047365,
               "name": "Josh Jacobs",
               "lineup_slot_id": 3,
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "ACTIVE",
               "pro_team_id": 9,
               "default_position_id": 2
             },
@@ -1041,7 +1041,7 @@
               "player_id": 4882093,
               "name": "Bhayshul Tuten",
               "lineup_slot_id": 2,
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "ACTIVE",
               "pro_team_id": 30,
               "default_position_id": 2
             },
@@ -1049,7 +1049,7 @@
               "player_id": 5083076,
               "name": "Harold Fannin Jr.",
               "lineup_slot_id": 6,
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "ACTIVE",
               "pro_team_id": 5,
               "default_position_id": 4
             },
@@ -1138,7 +1138,7 @@
               "player_id": 4432665,
               "name": "Brock Bowers",
               "lineup_slot_id": 6,
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "ACTIVE",
               "pro_team_id": 13,
               "default_position_id": 4
             },
@@ -1154,7 +1154,7 @@
               "player_id": 3915511,
               "name": "Joe Burrow",
               "lineup_slot_id": 0,
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "ACTIVE",
               "pro_team_id": 4,
               "default_position_id": 1
             },
@@ -1218,7 +1218,7 @@
               "player_id": 3054850,
               "name": "Alvin Kamara",
               "lineup_slot_id": 20,
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "ACTIVE",
               "pro_team_id": 18,
               "default_position_id": 2
             },
@@ -1589,7 +1589,7 @@
               "player_id": 4429615,
               "name": "Zay Flowers",
               "lineup_slot_id": 4,
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "ACTIVE",
               "pro_team_id": 33,
               "default_position_id": 3
             },
@@ -2048,7 +2048,7 @@
               "player_id": 5083076,
               "name": "Harold Fannin Jr.",
               "lineup_slot_id": 6,
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "ACTIVE",
               "pro_team_id": 5,
               "default_position_id": 4
             },
@@ -2153,7 +2153,7 @@
               "player_id": 4429795,
               "name": "Jahmyr Gibbs",
               "lineup_slot_id": 3,
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "ACTIVE",
               "pro_team_id": 8,
               "default_position_id": 2
             },
@@ -2177,7 +2177,7 @@
               "player_id": 4882093,
               "name": "Bhayshul Tuten",
               "lineup_slot_id": 20,
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "ACTIVE",
               "pro_team_id": 30,
               "default_position_id": 2
             },
@@ -2321,7 +2321,7 @@
             {
               "player_id": 4596448,
               "name": "Bucky Irving",
-              "lineup_slot_id": 2,
+              "lineup_slot_id": 20,
               "injury_status": "OUT",
               "pro_team_id": 27,
               "default_position_id": 2
@@ -2329,8 +2329,8 @@
             {
               "player_id": 4047365,
               "name": "Josh Jacobs",
-              "lineup_slot_id": 20,
-              "injury_status": "QUESTIONABLE",
+              "lineup_slot_id": 2,
+              "injury_status": "ACTIVE",
               "pro_team_id": 9,
               "default_position_id": 2
             },
@@ -2604,7 +2604,7 @@
               "player_id": 4432665,
               "name": "Brock Bowers",
               "lineup_slot_id": 6,
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "ACTIVE",
               "pro_team_id": 13,
               "default_position_id": 4
             },
@@ -2902,7 +2902,7 @@
               "player_id": 4429615,
               "name": "Zay Flowers",
               "lineup_slot_id": 4,
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "ACTIVE",
               "pro_team_id": 33,
               "default_position_id": 3
             },
@@ -3055,7 +3055,7 @@
               "player_id": 3915511,
               "name": "Joe Burrow",
               "lineup_slot_id": 0,
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "ACTIVE",
               "pro_team_id": 4,
               "default_position_id": 1
             },
