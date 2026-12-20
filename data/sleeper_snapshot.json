@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-19T15:58:09.837954+00:00",
+  "updated_at_utc": "2026-12-20T16:16:05.453407+00:00",
   "season": "2026",
   "week": 15,
   "leagues": {
@@ -267,12 +267,12 @@
           "adds": {
             "9506": 5
           },
-          "drops": {
-            "13274": 5
-          },
           "consenter_ids": [
             5
           ],
+          "drops": {
+            "13274": 5
+          },
           "roster_ids": [
             5
           ],
@@ -296,12 +296,12 @@
           "adds": {
             "5119": 6
           },
-          "drops": {
-            "11603": 6
-          },
           "consenter_ids": [
             6
           ],
+          "drops": {
+            "11603": 6
+          },
           "roster_ids": [
             6
           ],
@@ -313,102 +313,102 @@
         {
           "id": "12472",
           "name": "Raheim Sanders",
-          "adds": 390472
+          "adds": 317544
         },
         {
           "id": "7694",
           "name": "Tommy Tremble",
-          "adds": 249312
-        },
-        {
-          "id": "12787",
-          "name": "Josh Williams",
-          "adds": 207576
-        },
-        {
-          "id": "12500",
-          "name": "Quinn Ewers",
-          "adds": 149580
+          "adds": 219308
         },
         {
           "id": "11435",
           "name": "Emanuel Wilson",
-          "adds": 82080
+          "adds": 147015
+        },
+        {
+          "id": "12787",
+          "name": "Josh Williams",
+          "adds": 86013
         },
         {
           "id": "WAS",
           "name": "WAS",
-          "adds": 58415
+          "adds": 82019
+        },
+        {
+          "id": "12500",
+          "name": "Quinn Ewers",
+          "adds": 59436
         },
         {
           "id": "13317",
           "name": "Ted Hurst III",
-          "adds": 54798
+          "adds": 53292
         },
         {
           "id": "8111",
           "name": "Cade Otton",
-          "adds": 48378
-        },
-        {
-          "id": "13424",
-          "name": "Seth McGowan",
-          "adds": 35816
-        },
-        {
-          "id": "1373",
-          "name": "Geno Smith",
-          "adds": 35032
-        },
-        {
-          "id": "11562",
-          "name": "Spencer Rattler",
-          "adds": 24472
-        },
-        {
-          "id": "3271",
-          "name": "Tyler Higbee",
-          "adds": 23049
+          "adds": 49128
         },
         {
           "id": "1433",
           "name": "Brandon McManus",
-          "adds": 20864
+          "adds": 38184
         },
         {
-          "id": "11648",
-          "name": "Kedon Slovis",
-          "adds": 19328
+          "id": "13424",
+          "name": "Seth McGowan",
+          "adds": 33720
+        },
+        {
+          "id": "13296",
+          "name": "Caleb Douglas",
+          "adds": 28208
+        },
+        {
+          "id": "3271",
+          "name": "Tyler Higbee",
+          "adds": 27549
         },
         {
           "id": "TB",
           "name": "TB",
-          "adds": 18545
+          "adds": 22980
         },
         {
-          "id": "5995",
-          "name": "Justice Hill",
-          "adds": 17550
+          "id": "11562",
+          "name": "Spencer Rattler",
+          "adds": 22840
         },
         {
-          "id": "13276",
-          "name": "Omar Cooper Jr.",
-          "adds": 17512
-        },
-        {
-          "id": "4144",
-          "name": "Jonnu Smith",
-          "adds": 15337
-        },
-        {
-          "id": "11576",
-          "name": "Braelon Allen",
-          "adds": 15124
+          "id": "CLE",
+          "name": "CLE",
+          "adds": 19145
         },
         {
           "id": "11762",
           "name": "Anthony Gould",
-          "adds": 14882
+          "adds": 18347
+        },
+        {
+          "id": "1373",
+          "name": "Geno Smith",
+          "adds": 16872
+        },
+        {
+          "id": "8161",
+          "name": "Malik Willis",
+          "adds": 15687
+        },
+        {
+          "id": "11576",
+          "name": "Braelon Allen",
+          "adds": 15668
+        },
+        {
+          "id": "NYJ",
+          "name": "NYJ",
+          "adds": 15272
         }
       ]
     },
@@ -551,6 +551,77 @@
           "status": "complete",
           "type": "free_agent",
           "metadata": null,
+          "created": 1797704971269,
+          "settings": null,
+          "leg": 15,
+          "draft_picks": [],
+          "creator": "1018776486419009536",
+          "transaction_id": "1440082661602254848",
+          "adds": {
+            "10218": 5
+          },
+          "consenter_ids": [
+            5
+          ],
+          "drops": null,
+          "roster_ids": [
+            5
+          ],
+          "status_updated": 1797704971269,
+          "waiver_budget": []
+        },
+        {
+          "status": "complete",
+          "type": "free_agent",
+          "metadata": null,
+          "created": 1797704957480,
+          "settings": null,
+          "leg": 15,
+          "draft_picks": [],
+          "creator": "1018776486419009536",
+          "transaction_id": "1440082603766988800",
+          "adds": {
+            "13287": 5
+          },
+          "consenter_ids": [
+            5
+          ],
+          "drops": {
+            "10218": 5
+          },
+          "roster_ids": [
+            5
+          ],
+          "status_updated": 1797704957480,
+          "waiver_budget": []
+        },
+        {
+          "status": "complete",
+          "type": "free_agent",
+          "metadata": null,
+          "created": 1797704940238,
+          "settings": null,
+          "leg": 15,
+          "draft_picks": [],
+          "creator": "1018776486419009536",
+          "transaction_id": "1440082531444588544",
+          "adds": null,
+          "consenter_ids": [
+            5
+          ],
+          "drops": {
+            "13287": 5
+          },
+          "roster_ids": [
+            5
+          ],
+          "status_updated": 1797704940238,
+          "waiver_budget": []
+        },
+        {
+          "status": "complete",
+          "type": "free_agent",
+          "metadata": null,
           "created": 1797526894389,
           "settings": null,
           "leg": 15,
@@ -560,10 +631,10 @@
           "adds": {
             "12481": 8
           },
-          "drops": null,
           "consenter_ids": [
             8
           ],
+          "drops": null,
           "roster_ids": [
             8
           ],
@@ -581,12 +652,12 @@
           "creator": "1389823443402235904",
           "transaction_id": "1439335506155442176",
           "adds": null,
-          "drops": {
-            "9484": 8
-          },
           "consenter_ids": [
             8
           ],
+          "drops": {
+            "9484": 8
+          },
           "roster_ids": [
             8
           ],
@@ -606,12 +677,12 @@
           "adds": {
             "13317": 10
           },
-          "drops": {
-            "1945": 10
-          },
           "consenter_ids": [
             10
           ],
+          "drops": {
+            "1945": 10
+          },
           "roster_ids": [
             10
           ],
@@ -631,12 +702,12 @@
           "adds": {
             "10218": 5
           },
-          "drops": {
-            "11584": 5
-          },
           "consenter_ids": [
             5
           ],
+          "drops": {
+            "11584": 5
+          },
           "roster_ids": [
             5
           ],
@@ -656,12 +727,12 @@
           "adds": {
             "9506": 5
           },
-          "drops": {
-            "12481": 5
-          },
           "consenter_ids": [
             5
           ],
+          "drops": {
+            "12481": 5
+          },
           "roster_ids": [
             5
           ],
@@ -681,10 +752,10 @@
           "adds": {
             "4892": 5
           },
-          "drops": null,
           "consenter_ids": [
             5
           ],
+          "drops": null,
           "roster_ids": [
             5
           ],
@@ -702,12 +773,12 @@
           "creator": "1018776486419009536",
           "transaction_id": "1438574662375215104",
           "adds": null,
-          "drops": {
-            "2505": 5
-          },
           "consenter_ids": [
             5
           ],
+          "drops": {
+            "2505": 5
+          },
           "roster_ids": [
             5
           ],
@@ -727,12 +798,12 @@
           "adds": {
             "11635": 2
           },
-          "drops": {
-            "8205": 2
-          },
           "consenter_ids": [
             2
           ],
+          "drops": {
+            "8205": 2
+          },
           "roster_ids": [
             2
           ],
@@ -744,102 +815,102 @@
         {
           "id": "7694",
           "name": "Tommy Tremble",
-          "adds": 249312
-        },
-        {
-          "id": "12787",
-          "name": "Josh Williams",
-          "adds": 207576
-        },
-        {
-          "id": "12500",
-          "name": "Quinn Ewers",
-          "adds": 149580
+          "adds": 219308
         },
         {
           "id": "11435",
           "name": "Emanuel Wilson",
-          "adds": 82080
+          "adds": 147015
         },
         {
-          "id": "5119",
-          "name": "Jason Sanders",
-          "adds": 60005
+          "id": "12787",
+          "name": "Josh Williams",
+          "adds": 86013
         },
         {
           "id": "WAS",
           "name": "WAS",
-          "adds": 58415
+          "adds": 82019
         },
         {
-          "id": "421",
-          "name": "Matthew Stafford",
-          "adds": 40923
+          "id": "5119",
+          "name": "Jason Sanders",
+          "adds": 70350
         },
         {
-          "id": "12718",
-          "name": "Konata Mumpfield",
-          "adds": 40383
-        },
-        {
-          "id": "12469",
-          "name": "Dylan Sampson",
-          "adds": 37705
-        },
-        {
-          "id": "13424",
-          "name": "Seth McGowan",
-          "adds": 35816
-        },
-        {
-          "id": "1373",
-          "name": "Geno Smith",
-          "adds": 35032
-        },
-        {
-          "id": "12492",
-          "name": "Pat Bryant",
-          "adds": 25360
-        },
-        {
-          "id": "11562",
-          "name": "Spencer Rattler",
-          "adds": 24472
-        },
-        {
-          "id": "3271",
-          "name": "Tyler Higbee",
-          "adds": 23049
+          "id": "12500",
+          "name": "Quinn Ewers",
+          "adds": 59436
         },
         {
           "id": "1433",
           "name": "Brandon McManus",
-          "adds": 20864
+          "adds": 38184
         },
         {
-          "id": "11648",
-          "name": "Kedon Slovis",
-          "adds": 19328
+          "id": "13424",
+          "name": "Seth McGowan",
+          "adds": 33720
+        },
+        {
+          "id": "12718",
+          "name": "Konata Mumpfield",
+          "adds": 30519
+        },
+        {
+          "id": "13296",
+          "name": "Caleb Douglas",
+          "adds": 28208
+        },
+        {
+          "id": "3271",
+          "name": "Tyler Higbee",
+          "adds": 27549
+        },
+        {
+          "id": "12492",
+          "name": "Pat Bryant",
+          "adds": 24856
         },
         {
           "id": "TB",
           "name": "TB",
-          "adds": 18545
+          "adds": 22980
         },
         {
-          "id": "5995",
-          "name": "Justice Hill",
-          "adds": 17550
+          "id": "11562",
+          "name": "Spencer Rattler",
+          "adds": 22840
         },
         {
-          "id": "13276",
-          "name": "Omar Cooper Jr.",
-          "adds": 17512
+          "id": "421",
+          "name": "Matthew Stafford",
+          "adds": 22293
         },
         {
-          "id": "4144",
-          "name": "Jonnu Smith",
-          "adds": 15337
+          "id": "8134",
+          "name": "Khalil Shakir",
+          "adds": 20925
+        },
+        {
+          "id": "11762",
+          "name": "Anthony Gould",
+          "adds": 18347
+        },
+        {
+          "id": "1373",
+          "name": "Geno Smith",
+          "adds": 16872
+        },
+        {
+          "id": "8161",
+          "name": "Malik Willis",
+          "adds": 15687
+        },
+        {
+          "id": "11576",
+          "name": "Braelon Allen",
+          "adds": 15668
         }
       ]
     }
