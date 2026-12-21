@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-20T16:16:05.453407+00:00",
+  "updated_at_utc": "2026-12-21T20:21:37.791841+00:00",
   "season": "2026",
   "week": 15,
   "leagues": {
@@ -267,12 +267,12 @@
           "adds": {
             "9506": 5
           },
-          "consenter_ids": [
-            5
-          ],
           "drops": {
             "13274": 5
           },
+          "consenter_ids": [
+            5
+          ],
           "roster_ids": [
             5
           ],
@@ -296,12 +296,12 @@
           "adds": {
             "5119": 6
           },
-          "consenter_ids": [
-            6
-          ],
           "drops": {
             "11603": 6
           },
+          "consenter_ids": [
+            6
+          ],
           "roster_ids": [
             6
           ],
@@ -311,104 +311,104 @@
       ],
       "unrostered_trending_adds": [
         {
-          "id": "12472",
-          "name": "Raheim Sanders",
-          "adds": 317544
+          "id": "11435",
+          "name": "Emanuel Wilson",
+          "adds": 223218
         },
         {
           "id": "7694",
           "name": "Tommy Tremble",
-          "adds": 219308
+          "adds": 143464
         },
         {
-          "id": "11435",
-          "name": "Emanuel Wilson",
-          "adds": 147015
+          "id": "8154",
+          "name": "Brian Robinson Jr.",
+          "adds": 109806
         },
         {
-          "id": "12787",
-          "name": "Josh Williams",
-          "adds": 86013
+          "id": "12499",
+          "name": "Elic Ayomanor",
+          "adds": 81320
         },
         {
-          "id": "WAS",
-          "name": "WAS",
-          "adds": 82019
+          "id": "12502",
+          "name": "Gunnar Helm",
+          "adds": 78176
         },
         {
-          "id": "12500",
-          "name": "Quinn Ewers",
-          "adds": 59436
+          "id": "NO",
+          "name": "NO",
+          "adds": 76815
         },
         {
-          "id": "13317",
-          "name": "Ted Hurst III",
-          "adds": 53292
+          "id": "12472",
+          "name": "Raheim Sanders",
+          "adds": 58512
         },
         {
-          "id": "8111",
-          "name": "Cade Otton",
-          "adds": 49128
+          "id": "9756",
+          "name": "Jordan Addison",
+          "adds": 49185
         },
         {
-          "id": "1433",
-          "name": "Brandon McManus",
-          "adds": 38184
+          "id": "6083",
+          "name": "Matt Gay",
+          "adds": 30040
         },
         {
-          "id": "13424",
-          "name": "Seth McGowan",
-          "adds": 33720
+          "id": "9754",
+          "name": "Quentin Johnston",
+          "adds": 26712
         },
         {
-          "id": "13296",
-          "name": "Caleb Douglas",
-          "adds": 28208
-        },
-        {
-          "id": "3271",
-          "name": "Tyler Higbee",
-          "adds": 27549
-        },
-        {
-          "id": "TB",
-          "name": "TB",
-          "adds": 22980
-        },
-        {
-          "id": "11562",
-          "name": "Spencer Rattler",
-          "adds": 22840
-        },
-        {
-          "id": "CLE",
-          "name": "CLE",
-          "adds": 19145
-        },
-        {
-          "id": "11762",
-          "name": "Anthony Gould",
-          "adds": 18347
-        },
-        {
-          "id": "1373",
-          "name": "Geno Smith",
-          "adds": 16872
-        },
-        {
-          "id": "8161",
-          "name": "Malik Willis",
-          "adds": 15687
+          "id": "7553",
+          "name": "Kyle Pitts Sr.",
+          "adds": 23618
         },
         {
           "id": "11576",
           "name": "Braelon Allen",
-          "adds": 15668
+          "adds": 22004
         },
         {
-          "id": "NYJ",
-          "name": "NYJ",
-          "adds": 15272
+          "id": "6865",
+          "name": "Colby Parkinson",
+          "adds": 21564
+        },
+        {
+          "id": "11562",
+          "name": "Spencer Rattler",
+          "adds": 20568
+        },
+        {
+          "id": "11579",
+          "name": "Audric Estime",
+          "adds": 16146
+        },
+        {
+          "id": "13424",
+          "name": "Seth McGowan",
+          "adds": 15552
+        },
+        {
+          "id": "3271",
+          "name": "Tyler Higbee",
+          "adds": 15372
+        },
+        {
+          "id": "NE",
+          "name": "NE",
+          "adds": 14322
+        },
+        {
+          "id": "12535",
+          "name": "Isaac TeSlaa",
+          "adds": 11824
+        },
+        {
+          "id": "12520",
+          "name": "Xavier Restrepo",
+          "adds": 11760
         }
       ]
     },
@@ -813,104 +813,104 @@
       ],
       "unrostered_trending_adds": [
         {
-          "id": "7694",
-          "name": "Tommy Tremble",
-          "adds": 219308
-        },
-        {
           "id": "11435",
           "name": "Emanuel Wilson",
-          "adds": 147015
+          "adds": 223218
         },
         {
-          "id": "12787",
-          "name": "Josh Williams",
-          "adds": 86013
+          "id": "7694",
+          "name": "Tommy Tremble",
+          "adds": 143464
         },
         {
-          "id": "WAS",
-          "name": "WAS",
-          "adds": 82019
+          "id": "8154",
+          "name": "Brian Robinson Jr.",
+          "adds": 109806
         },
         {
-          "id": "5119",
-          "name": "Jason Sanders",
-          "adds": 70350
+          "id": "13269",
+          "name": "Fernando Mendoza",
+          "adds": 91672
         },
         {
-          "id": "12500",
-          "name": "Quinn Ewers",
-          "adds": 59436
+          "id": "12499",
+          "name": "Elic Ayomanor",
+          "adds": 81320
         },
         {
-          "id": "1433",
-          "name": "Brandon McManus",
-          "adds": 38184
+          "id": "12502",
+          "name": "Gunnar Helm",
+          "adds": 78176
         },
         {
-          "id": "13424",
-          "name": "Seth McGowan",
-          "adds": 33720
+          "id": "NO",
+          "name": "NO",
+          "adds": 76815
         },
         {
-          "id": "12718",
-          "name": "Konata Mumpfield",
-          "adds": 30519
-        },
-        {
-          "id": "13296",
-          "name": "Caleb Douglas",
-          "adds": 28208
-        },
-        {
-          "id": "3271",
-          "name": "Tyler Higbee",
-          "adds": 27549
+          "id": "9756",
+          "name": "Jordan Addison",
+          "adds": 49185
         },
         {
           "id": "12492",
           "name": "Pat Bryant",
-          "adds": 24856
-        },
-        {
-          "id": "TB",
-          "name": "TB",
-          "adds": 22980
-        },
-        {
-          "id": "11562",
-          "name": "Spencer Rattler",
-          "adds": 22840
-        },
-        {
-          "id": "421",
-          "name": "Matthew Stafford",
-          "adds": 22293
+          "adds": 40728
         },
         {
           "id": "8134",
           "name": "Khalil Shakir",
-          "adds": 20925
+          "adds": 38646
         },
         {
-          "id": "11762",
-          "name": "Anthony Gould",
-          "adds": 18347
-        },
-        {
-          "id": "1373",
-          "name": "Geno Smith",
-          "adds": 16872
-        },
-        {
-          "id": "8161",
-          "name": "Malik Willis",
-          "adds": 15687
+          "id": "9754",
+          "name": "Quentin Johnston",
+          "adds": 26712
         },
         {
           "id": "11576",
           "name": "Braelon Allen",
-          "adds": 15668
+          "adds": 22004
+        },
+        {
+          "id": "6865",
+          "name": "Colby Parkinson",
+          "adds": 21564
+        },
+        {
+          "id": "12718",
+          "name": "Konata Mumpfield",
+          "adds": 21528
+        },
+        {
+          "id": "11562",
+          "name": "Spencer Rattler",
+          "adds": 20568
+        },
+        {
+          "id": "5119",
+          "name": "Jason Sanders",
+          "adds": 20255
+        },
+        {
+          "id": "11579",
+          "name": "Audric Estime",
+          "adds": 16146
+        },
+        {
+          "id": "13424",
+          "name": "Seth McGowan",
+          "adds": 15552
+        },
+        {
+          "id": "3271",
+          "name": "Tyler Higbee",
+          "adds": 15372
+        },
+        {
+          "id": "NE",
+          "name": "NE",
+          "adds": 14322
         }
       ]
     }
