@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2026-12-21T20:21:38.552176+00:00",
+  "updated_at_utc": "2026-12-22T18:05:07.079736+00:00",
   "leagues": {
     "2026 Pop-a-Top": {
       "league_id": 820491,
       "league_name": "2026 Pop-a-Top",
       "season": 2026,
-      "week": 15,
+      "week": 16,
       "team_count": 10,
       "lineup_slot_counts": {
         "0": 1,
@@ -348,7 +348,7 @@
         {
           "team_id": 1,
           "record": {
-            "wins": 10,
+            "wins": 11,
             "losses": 4
           },
           "roster": [
@@ -380,7 +380,7 @@
               "player_id": 4596448,
               "name": "Bucky Irving",
               "lineup_slot_id": 20,
-              "injury_status": "OUT",
+              "injury_status": "QUESTIONABLE",
               "pro_team_id": 27,
               "default_position_id": 2
             },
@@ -478,7 +478,7 @@
           "team_id": 3,
           "record": {
             "wins": 6,
-            "losses": 8
+            "losses": 9
           },
           "roster": [
             {
@@ -597,7 +597,7 @@
               "player_id": 4360310,
               "name": "Trevor Lawrence",
               "lineup_slot_id": 20,
-              "injury_status": "OUT",
+              "injury_status": "QUESTIONABLE",
               "pro_team_id": 30,
               "default_position_id": 1
             }
@@ -607,7 +607,7 @@
           "team_id": 4,
           "record": {
             "wins": 5,
-            "losses": 9
+            "losses": 10
           },
           "roster": [
             {
@@ -735,7 +735,7 @@
         {
           "team_id": 6,
           "record": {
-            "wins": 8,
+            "wins": 9,
             "losses": 6
           },
           "roster": [
@@ -767,7 +767,7 @@
               "player_id": 4241478,
               "name": "DeVonta Smith",
               "lineup_slot_id": 20,
-              "injury_status": "ACTIVE",
+              "injury_status": "QUESTIONABLE",
               "pro_team_id": 21,
               "default_position_id": 3
             },
@@ -864,7 +864,7 @@
         {
           "team_id": 7,
           "record": {
-            "wins": 8,
+            "wins": 9,
             "losses": 6
           },
           "roster": [
@@ -993,7 +993,7 @@
         {
           "team_id": 8,
           "record": {
-            "wins": 2,
+            "wins": 3,
             "losses": 12
           },
           "roster": [
@@ -1105,7 +1105,7 @@
               "player_id": 4711533,
               "name": "Ollie Gordon II",
               "lineup_slot_id": 20,
-              "injury_status": "OUT",
+              "injury_status": "QUESTIONABLE",
               "pro_team_id": 15,
               "default_position_id": 2
             },
@@ -1123,7 +1123,7 @@
           "team_id": 9,
           "record": {
             "wins": 7,
-            "losses": 7
+            "losses": 8
           },
           "roster": [
             {
@@ -1252,7 +1252,7 @@
           "team_id": 13,
           "record": {
             "wins": 9,
-            "losses": 5
+            "losses": 6
           },
           "roster": [
             {
@@ -1266,7 +1266,7 @@
             {
               "player_id": 4362238,
               "name": "Chase Brown",
-              "lineup_slot_id": 2,
+              "lineup_slot_id": 20,
               "injury_status": "QUESTIONABLE",
               "pro_team_id": 4,
               "default_position_id": 2
@@ -1298,7 +1298,7 @@
             {
               "player_id": -16034,
               "name": "Texans D/ST",
-              "lineup_slot_id": 20,
+              "lineup_slot_id": 16,
               "injury_status": null,
               "pro_team_id": 34,
               "default_position_id": 16
@@ -1314,7 +1314,7 @@
             {
               "player_id": 3916148,
               "name": "Tony Pollard",
-              "lineup_slot_id": 3,
+              "lineup_slot_id": 2,
               "injury_status": "ACTIVE",
               "pro_team_id": 10,
               "default_position_id": 2
@@ -1346,7 +1346,7 @@
             {
               "player_id": 4600981,
               "name": "Pat Bryant",
-              "lineup_slot_id": 20,
+              "lineup_slot_id": 3,
               "injury_status": "ACTIVE",
               "pro_team_id": 7,
               "default_position_id": 3
@@ -1354,7 +1354,7 @@
             {
               "player_id": 4837248,
               "name": "Fernando Mendoza",
-              "lineup_slot_id": 20,
+              "lineup_slot_id": 0,
               "injury_status": "ACTIVE",
               "pro_team_id": 13,
               "default_position_id": 1
@@ -1362,7 +1362,7 @@
             {
               "player_id": 3052587,
               "name": "Baker Mayfield",
-              "lineup_slot_id": 0,
+              "lineup_slot_id": 20,
               "injury_status": "ACTIVE",
               "pro_team_id": 27,
               "default_position_id": 1
@@ -1370,7 +1370,7 @@
             {
               "player_id": -16009,
               "name": "Packers D/ST",
-              "lineup_slot_id": 16,
+              "lineup_slot_id": 20,
               "injury_status": null,
               "pro_team_id": 9,
               "default_position_id": 16
@@ -1381,7 +1381,7 @@
           "team_id": 14,
           "record": {
             "wins": 8,
-            "losses": 6
+            "losses": 7
           },
           "roster": [
             {
@@ -1396,7 +1396,7 @@
               "player_id": 4723086,
               "name": "Colston Loveland",
               "lineup_slot_id": 20,
-              "injury_status": "OUT",
+              "injury_status": "QUESTIONABLE",
               "pro_team_id": 3,
               "default_position_id": 4
             },
@@ -1509,7 +1509,7 @@
         {
           "team_id": 15,
           "record": {
-            "wins": 7,
+            "wins": 8,
             "losses": 7
           },
           "roster": [
@@ -1581,7 +1581,7 @@
               "player_id": 17372,
               "name": "Chris Boswell",
               "lineup_slot_id": 20,
-              "injury_status": "OUT",
+              "injury_status": "QUESTIONABLE",
               "pro_team_id": 23,
               "default_position_id": 5
             },
@@ -1605,7 +1605,7 @@
               "player_id": 5081335,
               "name": "Drew Stevens",
               "lineup_slot_id": 17,
-              "injury_status": "OUT",
+              "injury_status": "INJURY_RESERVE",
               "pro_team_id": 28,
               "default_position_id": 5
             },
@@ -1641,7 +1641,7 @@
       "league_id": 415719,
       "league_name": "MUDCATS",
       "season": 2026,
-      "week": 15,
+      "week": 16,
       "team_count": 10,
       "lineup_slot_counts": {
         "0": 1,
@@ -2103,7 +2103,7 @@
             {
               "player_id": 4432577,
               "name": "C.J. Stroud",
-              "lineup_slot_id": 20,
+              "lineup_slot_id": 0,
               "injury_status": "ACTIVE",
               "pro_team_id": 34,
               "default_position_id": 1
@@ -2119,7 +2119,7 @@
             {
               "player_id": 3912547,
               "name": "Sam Darnold",
-              "lineup_slot_id": 0,
+              "lineup_slot_id": 20,
               "injury_status": "ACTIVE",
               "pro_team_id": 26,
               "default_position_id": 1
@@ -2322,7 +2322,7 @@
               "player_id": 4596448,
               "name": "Bucky Irving",
               "lineup_slot_id": 20,
-              "injury_status": "OUT",
+              "injury_status": "QUESTIONABLE",
               "pro_team_id": 27,
               "default_position_id": 2
             },
@@ -2338,7 +2338,7 @@
               "player_id": 4360310,
               "name": "Trevor Lawrence",
               "lineup_slot_id": 20,
-              "injury_status": "OUT",
+              "injury_status": "QUESTIONABLE",
               "pro_team_id": 30,
               "default_position_id": 1
             },
@@ -2370,7 +2370,7 @@
               "player_id": 4427095,
               "name": "DeMario Douglas",
               "lineup_slot_id": 20,
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "ACTIVE",
               "pro_team_id": 17,
               "default_position_id": 3
             },
@@ -2410,7 +2410,7 @@
               "player_id": 5081335,
               "name": "Drew Stevens",
               "lineup_slot_id": 17,
-              "injury_status": "OUT",
+              "injury_status": "INJURY_RESERVE",
               "pro_team_id": 28,
               "default_position_id": 5
             },
@@ -2612,7 +2612,7 @@
               "player_id": 4241478,
               "name": "DeVonta Smith",
               "lineup_slot_id": 20,
-              "injury_status": "ACTIVE",
+              "injury_status": "QUESTIONABLE",
               "pro_team_id": 21,
               "default_position_id": 3
             },
@@ -2982,7 +2982,7 @@
               "player_id": 17372,
               "name": "Chris Boswell",
               "lineup_slot_id": 17,
-              "injury_status": "OUT",
+              "injury_status": "QUESTIONABLE",
               "pro_team_id": 23,
               "default_position_id": 5
             },
@@ -3272,7 +3272,7 @@
               "player_id": 4711533,
               "name": "Ollie Gordon II",
               "lineup_slot_id": 20,
-              "injury_status": "OUT",
+              "injury_status": "QUESTIONABLE",
               "pro_team_id": 15,
               "default_position_id": 2
             },
