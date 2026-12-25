@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-24T17:51:33.858947+00:00",
+  "updated_at_utc": "2026-12-25T17:52:38.040237+00:00",
   "leagues": {
     "2026 Pop-a-Top": {
       "league_id": 820491,
@@ -549,7 +549,7 @@
               "player_id": 3042519,
               "name": "Aaron Jones Sr.",
               "lineup_slot_id": 20,
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "ACTIVE",
               "pro_team_id": 16,
               "default_position_id": 2
             },
@@ -597,7 +597,7 @@
               "player_id": 4360310,
               "name": "Trevor Lawrence",
               "lineup_slot_id": 20,
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "ACTIVE",
               "pro_team_id": 30,
               "default_position_id": 1
             }
@@ -928,7 +928,7 @@
               "player_id": 4047365,
               "name": "Josh Jacobs",
               "lineup_slot_id": 3,
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "ACTIVE",
               "pro_team_id": 9,
               "default_position_id": 2
             },
@@ -1064,7 +1064,7 @@
             {
               "player_id": -16023,
               "name": "Steelers D/ST",
-              "lineup_slot_id": 20,
+              "lineup_slot_id": 16,
               "injury_status": null,
               "pro_team_id": 23,
               "default_position_id": 16
@@ -1080,7 +1080,7 @@
             {
               "player_id": -16012,
               "name": "Chiefs D/ST",
-              "lineup_slot_id": 16,
+              "lineup_slot_id": 20,
               "injury_status": null,
               "pro_team_id": 12,
               "default_position_id": 16
@@ -1097,7 +1097,7 @@
               "player_id": 4695883,
               "name": "Jalen Coker",
               "lineup_slot_id": 20,
-              "injury_status": "ACTIVE",
+              "injury_status": "QUESTIONABLE",
               "pro_team_id": 29,
               "default_position_id": 3
             },
@@ -1138,7 +1138,7 @@
               "player_id": 4432665,
               "name": "Brock Bowers",
               "lineup_slot_id": 6,
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "ACTIVE",
               "pro_team_id": 13,
               "default_position_id": 4
             },
@@ -1154,7 +1154,7 @@
               "player_id": 3915511,
               "name": "Joe Burrow",
               "lineup_slot_id": 0,
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "ACTIVE",
               "pro_team_id": 4,
               "default_position_id": 1
             },
@@ -1178,7 +1178,7 @@
               "player_id": 4248528,
               "name": "Christian Watson",
               "lineup_slot_id": 4,
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "ACTIVE",
               "pro_team_id": 9,
               "default_position_id": 3
             },
@@ -1395,7 +1395,7 @@
             {
               "player_id": 4723086,
               "name": "Colston Loveland",
-              "lineup_slot_id": 20,
+              "lineup_slot_id": 6,
               "injury_status": "ACTIVE",
               "pro_team_id": 3,
               "default_position_id": 4
@@ -1467,7 +1467,7 @@
             {
               "player_id": 4576297,
               "name": "AJ Barner",
-              "lineup_slot_id": 6,
+              "lineup_slot_id": 20,
               "injury_status": "ACTIVE",
               "pro_team_id": 26,
               "default_position_id": 4
@@ -1516,7 +1516,7 @@
             {
               "player_id": 4242335,
               "name": "Jonathan Taylor",
-              "lineup_slot_id": 20,
+              "lineup_slot_id": 3,
               "injury_status": "ACTIVE",
               "pro_team_id": 11,
               "default_position_id": 2
@@ -1532,7 +1532,7 @@
             {
               "player_id": 4259545,
               "name": "D'Andre Swift",
-              "lineup_slot_id": 3,
+              "lineup_slot_id": 20,
               "injury_status": "ACTIVE",
               "pro_team_id": 3,
               "default_position_id": 2
@@ -1573,7 +1573,7 @@
               "player_id": 4426385,
               "name": "Zach Charbonnet",
               "lineup_slot_id": 20,
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "OUT",
               "pro_team_id": 26,
               "default_position_id": 2
             },
@@ -1581,14 +1581,14 @@
               "player_id": 17372,
               "name": "Chris Boswell",
               "lineup_slot_id": 20,
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "ACTIVE",
               "pro_team_id": 23,
               "default_position_id": 5
             },
             {
               "player_id": 4429615,
               "name": "Zay Flowers",
-              "lineup_slot_id": 20,
+              "lineup_slot_id": 4,
               "injury_status": "ACTIVE",
               "pro_team_id": 33,
               "default_position_id": 3
@@ -1604,18 +1604,10 @@
             {
               "player_id": 4373678,
               "name": "Khalil Shakir",
-              "lineup_slot_id": 4,
+              "lineup_slot_id": 20,
               "injury_status": "ACTIVE",
               "pro_team_id": 2,
               "default_position_id": 3
-            },
-            {
-              "player_id": 4243331,
-              "name": "Cade Otton",
-              "lineup_slot_id": 20,
-              "injury_status": "ACTIVE",
-              "pro_team_id": 27,
-              "default_position_id": 4
             },
             {
               "player_id": -16018,
@@ -1632,6 +1624,14 @@
               "injury_status": "ACTIVE",
               "pro_team_id": 13,
               "default_position_id": 5
+            },
+            {
+              "player_id": 4686728,
+              "name": "Gunnar Helm",
+              "lineup_slot_id": 20,
+              "injury_status": "ACTIVE",
+              "pro_team_id": 10,
+              "default_position_id": 4
             }
           ]
         }
@@ -2257,7 +2257,7 @@
               "player_id": 4695883,
               "name": "Jalen Coker",
               "lineup_slot_id": 20,
-              "injury_status": "ACTIVE",
+              "injury_status": "QUESTIONABLE",
               "pro_team_id": 29,
               "default_position_id": 3
             },
@@ -2330,7 +2330,7 @@
               "player_id": 4047365,
               "name": "Josh Jacobs",
               "lineup_slot_id": 2,
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "ACTIVE",
               "pro_team_id": 9,
               "default_position_id": 2
             },
@@ -2338,7 +2338,7 @@
               "player_id": 4360310,
               "name": "Trevor Lawrence",
               "lineup_slot_id": 20,
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "ACTIVE",
               "pro_team_id": 30,
               "default_position_id": 1
             },
@@ -2362,7 +2362,7 @@
               "player_id": 4880281,
               "name": "Jordyn Tyson",
               "lineup_slot_id": 20,
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "ACTIVE",
               "pro_team_id": 18,
               "default_position_id": 3
             },
@@ -2370,7 +2370,7 @@
               "player_id": 4427095,
               "name": "DeMario Douglas",
               "lineup_slot_id": 20,
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "ACTIVE",
               "pro_team_id": 17,
               "default_position_id": 3
             },
@@ -2394,7 +2394,7 @@
               "player_id": 4426385,
               "name": "Zach Charbonnet",
               "lineup_slot_id": 20,
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "OUT",
               "pro_team_id": 26,
               "default_position_id": 2
             },
@@ -2604,7 +2604,7 @@
               "player_id": 4432665,
               "name": "Brock Bowers",
               "lineup_slot_id": 6,
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "ACTIVE",
               "pro_team_id": 13,
               "default_position_id": 4
             },
@@ -2700,7 +2700,7 @@
               "player_id": 5081432,
               "name": "Antonio Williams",
               "lineup_slot_id": 20,
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "ACTIVE",
               "pro_team_id": 28,
               "default_position_id": 3
             },
@@ -2781,7 +2781,7 @@
               "player_id": 3042519,
               "name": "Aaron Jones Sr.",
               "lineup_slot_id": 20,
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "ACTIVE",
               "pro_team_id": 16,
               "default_position_id": 2
             },
@@ -2861,7 +2861,7 @@
               "player_id": 4870808,
               "name": "Jeremiyah Love",
               "lineup_slot_id": 20,
-              "injury_status": "INJURY_RESERVE",
+              "injury_status": "QUESTIONABLE",
               "pro_team_id": 22,
               "default_position_id": 2
             }
@@ -2982,7 +2982,7 @@
               "player_id": 17372,
               "name": "Chris Boswell",
               "lineup_slot_id": 17,
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "ACTIVE",
               "pro_team_id": 23,
               "default_position_id": 5
             },
@@ -3055,7 +3055,7 @@
               "player_id": 3915511,
               "name": "Joe Burrow",
               "lineup_slot_id": 0,
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "ACTIVE",
               "pro_team_id": 4,
               "default_position_id": 1
             },
@@ -3207,7 +3207,7 @@
             {
               "player_id": -16007,
               "name": "Broncos D/ST",
-              "lineup_slot_id": 16,
+              "lineup_slot_id": 20,
               "injury_status": null,
               "pro_team_id": 7,
               "default_position_id": 16
@@ -3216,7 +3216,7 @@
               "player_id": 4248528,
               "name": "Christian Watson",
               "lineup_slot_id": 4,
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "ACTIVE",
               "pro_team_id": 9,
               "default_position_id": 3
             },
@@ -3231,7 +3231,7 @@
             {
               "player_id": 5083315,
               "name": "Kenyon Sadiq",
-              "lineup_slot_id": 20,
+              "lineup_slot_id": 6,
               "injury_status": "ACTIVE",
               "pro_team_id": 20,
               "default_position_id": 4
@@ -3255,7 +3255,7 @@
             {
               "player_id": -16016,
               "name": "Vikings D/ST",
-              "lineup_slot_id": 20,
+              "lineup_slot_id": 16,
               "injury_status": null,
               "pro_team_id": 16,
               "default_position_id": 16
@@ -3287,7 +3287,7 @@
             {
               "player_id": 4685504,
               "name": "Sam Roush",
-              "lineup_slot_id": 6,
+              "lineup_slot_id": 20,
               "injury_status": "ACTIVE",
               "pro_team_id": 3,
               "default_position_id": 4
@@ -3377,7 +3377,7 @@
               "player_id": 2976212,
               "name": "Stefon Diggs",
               "lineup_slot_id": 4,
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "ACTIVE",
               "pro_team_id": 28,
               "default_position_id": 3
             },
