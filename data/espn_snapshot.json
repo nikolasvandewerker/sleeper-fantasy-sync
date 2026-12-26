@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-25T17:52:38.040237+00:00",
+  "updated_at_utc": "2026-12-26T16:55:26.182279+00:00",
   "leagues": {
     "2026 Pop-a-Top": {
       "league_id": 820491,
@@ -380,7 +380,7 @@
               "player_id": 4596448,
               "name": "Bucky Irving",
               "lineup_slot_id": 20,
-              "injury_status": "DOUBTFUL",
+              "injury_status": "OUT",
               "pro_team_id": 27,
               "default_position_id": 2
             },
@@ -396,7 +396,7 @@
               "player_id": 4385690,
               "name": "Dalton Kincaid",
               "lineup_slot_id": 6,
-              "injury_status": "ACTIVE",
+              "injury_status": "QUESTIONABLE",
               "pro_team_id": 2,
               "default_position_id": 4
             },
@@ -492,8 +492,8 @@
             {
               "player_id": 4426502,
               "name": "Drake London",
-              "lineup_slot_id": 4,
-              "injury_status": "QUESTIONABLE",
+              "lineup_slot_id": 20,
+              "injury_status": "OUT",
               "pro_team_id": 1,
               "default_position_id": 3
             },
@@ -508,7 +508,7 @@
             {
               "player_id": 4567750,
               "name": "Emeka Egbuka",
-              "lineup_slot_id": 20,
+              "lineup_slot_id": 4,
               "injury_status": "ACTIVE",
               "pro_team_id": 27,
               "default_position_id": 3
@@ -528,14 +528,6 @@
               "injury_status": "ACTIVE",
               "pro_team_id": 23,
               "default_position_id": 2
-            },
-            {
-              "player_id": 3116164,
-              "name": "Mike Gesicki",
-              "lineup_slot_id": 20,
-              "injury_status": "ACTIVE",
-              "pro_team_id": 4,
-              "default_position_id": 4
             },
             {
               "player_id": 4696044,
@@ -564,7 +556,7 @@
             {
               "player_id": 4361411,
               "name": "Pat Freiermuth",
-              "lineup_slot_id": 6,
+              "lineup_slot_id": 20,
               "injury_status": "QUESTIONABLE",
               "pro_team_id": 23,
               "default_position_id": 4
@@ -600,6 +592,14 @@
               "injury_status": "ACTIVE",
               "pro_team_id": 30,
               "default_position_id": 1
+            },
+            {
+              "player_id": 4372780,
+              "name": "Tommy Tremble",
+              "lineup_slot_id": 6,
+              "injury_status": "ACTIVE",
+              "pro_team_id": 29,
+              "default_position_id": 4
             }
           ]
         },
@@ -646,7 +646,7 @@
               "player_id": 4871023,
               "name": "Carnell Tate",
               "lineup_slot_id": 20,
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "OUT",
               "pro_team_id": 10,
               "default_position_id": 3
             },
@@ -654,7 +654,7 @@
               "player_id": 16737,
               "name": "Mike Evans",
               "lineup_slot_id": 4,
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "OUT",
               "pro_team_id": 25,
               "default_position_id": 3
             },
@@ -775,7 +775,7 @@
               "player_id": 3915416,
               "name": "DJ Moore",
               "lineup_slot_id": 4,
-              "injury_status": "ACTIVE",
+              "injury_status": "QUESTIONABLE",
               "pro_team_id": 2,
               "default_position_id": 3
             },
@@ -831,7 +831,7 @@
               "player_id": 4360248,
               "name": "Kyle Pitts Sr.",
               "lineup_slot_id": 20,
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "ACTIVE",
               "pro_team_id": 1,
               "default_position_id": 4
             },
@@ -1041,7 +1041,7 @@
               "player_id": 4882093,
               "name": "Bhayshul Tuten",
               "lineup_slot_id": 2,
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "ACTIVE",
               "pro_team_id": 30,
               "default_position_id": 2
             },
@@ -1105,7 +1105,7 @@
               "player_id": 4711533,
               "name": "Ollie Gordon II",
               "lineup_slot_id": 3,
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "ACTIVE",
               "pro_team_id": 15,
               "default_position_id": 2
             },
@@ -1129,8 +1129,8 @@
             {
               "player_id": 4430807,
               "name": "Bijan Robinson",
-              "lineup_slot_id": 2,
-              "injury_status": "QUESTIONABLE",
+              "lineup_slot_id": 20,
+              "injury_status": "OUT",
               "pro_team_id": 1,
               "default_position_id": 2
             },
@@ -1217,7 +1217,7 @@
             {
               "player_id": 3054850,
               "name": "Alvin Kamara",
-              "lineup_slot_id": 20,
+              "lineup_slot_id": 2,
               "injury_status": "ACTIVE",
               "pro_team_id": 18,
               "default_position_id": 2
@@ -1226,7 +1226,7 @@
               "player_id": 4870653,
               "name": "KC Concepcion",
               "lineup_slot_id": 20,
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "ACTIVE",
               "pro_team_id": 5,
               "default_position_id": 3
             },
@@ -1242,7 +1242,7 @@
               "player_id": 4608686,
               "name": "Kyle Monangai",
               "lineup_slot_id": 3,
-              "injury_status": "ACTIVE",
+              "injury_status": "QUESTIONABLE",
               "pro_team_id": 3,
               "default_position_id": 2
             }
@@ -1320,18 +1320,10 @@
               "default_position_id": 2
             },
             {
-              "player_id": 4428331,
-              "name": "Rashee Rice",
-              "lineup_slot_id": 20,
-              "injury_status": "ACTIVE",
-              "pro_team_id": 12,
-              "default_position_id": 3
-            },
-            {
               "player_id": 3126486,
               "name": "Deebo Samuel Sr.",
-              "lineup_slot_id": 4,
-              "injury_status": "QUESTIONABLE",
+              "lineup_slot_id": 20,
+              "injury_status": "OUT",
               "pro_team_id": 25,
               "default_position_id": 3
             },
@@ -1374,6 +1366,14 @@
               "injury_status": "ACTIVE",
               "pro_team_id": 24,
               "default_position_id": 1
+            },
+            {
+              "player_id": 4883647,
+              "name": "Elic Ayomanor",
+              "lineup_slot_id": 4,
+              "injury_status": "ACTIVE",
+              "pro_team_id": 10,
+              "default_position_id": 3
             }
           ]
         },
@@ -1581,7 +1581,7 @@
               "player_id": 17372,
               "name": "Chris Boswell",
               "lineup_slot_id": 20,
-              "injury_status": "ACTIVE",
+              "injury_status": "QUESTIONABLE",
               "pro_team_id": 23,
               "default_position_id": 5
             },
@@ -2177,7 +2177,7 @@
               "player_id": 4882093,
               "name": "Bhayshul Tuten",
               "lineup_slot_id": 20,
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "ACTIVE",
               "pro_team_id": 30,
               "default_position_id": 2
             },
@@ -2192,8 +2192,8 @@
             {
               "player_id": 16737,
               "name": "Mike Evans",
-              "lineup_slot_id": 4,
-              "injury_status": "QUESTIONABLE",
+              "lineup_slot_id": 20,
+              "injury_status": "OUT",
               "pro_team_id": 25,
               "default_position_id": 3
             },
@@ -2225,7 +2225,7 @@
               "player_id": 3915416,
               "name": "DJ Moore",
               "lineup_slot_id": 4,
-              "injury_status": "ACTIVE",
+              "injury_status": "QUESTIONABLE",
               "pro_team_id": 2,
               "default_position_id": 3
             },
@@ -2236,14 +2236,6 @@
               "injury_status": "ACTIVE",
               "pro_team_id": 17,
               "default_position_id": 4
-            },
-            {
-              "player_id": 3126486,
-              "name": "Deebo Samuel Sr.",
-              "lineup_slot_id": 20,
-              "injury_status": "QUESTIONABLE",
-              "pro_team_id": 25,
-              "default_position_id": 3
             },
             {
               "player_id": 17427,
@@ -2284,6 +2276,14 @@
               "injury_status": null,
               "pro_team_id": 18,
               "default_position_id": 16
+            },
+            {
+              "player_id": 4883647,
+              "name": "Elic Ayomanor",
+              "lineup_slot_id": 4,
+              "injury_status": "ACTIVE",
+              "pro_team_id": 10,
+              "default_position_id": 3
             }
           ]
         },
@@ -2322,7 +2322,7 @@
               "player_id": 4596448,
               "name": "Bucky Irving",
               "lineup_slot_id": 20,
-              "injury_status": "DOUBTFUL",
+              "injury_status": "OUT",
               "pro_team_id": 27,
               "default_position_id": 2
             },
@@ -2451,7 +2451,7 @@
               "player_id": 4426502,
               "name": "Drake London",
               "lineup_slot_id": 4,
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "OUT",
               "pro_team_id": 1,
               "default_position_id": 3
             },
@@ -2595,7 +2595,7 @@
             {
               "player_id": 3043078,
               "name": "Derrick Henry",
-              "lineup_slot_id": 3,
+              "lineup_slot_id": 20,
               "injury_status": "ACTIVE",
               "pro_team_id": 33,
               "default_position_id": 2
@@ -2619,7 +2619,7 @@
             {
               "player_id": 4426348,
               "name": "Jayden Daniels",
-              "lineup_slot_id": 0,
+              "lineup_slot_id": 20,
               "injury_status": "ACTIVE",
               "pro_team_id": 28,
               "default_position_id": 1
@@ -2635,7 +2635,7 @@
             {
               "player_id": 3139477,
               "name": "Patrick Mahomes",
-              "lineup_slot_id": 20,
+              "lineup_slot_id": 0,
               "injury_status": "ACTIVE",
               "pro_team_id": 12,
               "default_position_id": 1
@@ -2643,7 +2643,7 @@
             {
               "player_id": 4432620,
               "name": "Parker Washington",
-              "lineup_slot_id": 20,
+              "lineup_slot_id": 3,
               "injury_status": "ACTIVE",
               "pro_team_id": 30,
               "default_position_id": 3
@@ -2789,7 +2789,7 @@
               "player_id": 4385690,
               "name": "Dalton Kincaid",
               "lineup_slot_id": 6,
-              "injury_status": "ACTIVE",
+              "injury_status": "QUESTIONABLE",
               "pro_team_id": 2,
               "default_position_id": 4
             },
@@ -2861,7 +2861,7 @@
               "player_id": 4870808,
               "name": "Jeremiyah Love",
               "lineup_slot_id": 20,
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "ACTIVE",
               "pro_team_id": 22,
               "default_position_id": 2
             }
@@ -2982,7 +2982,7 @@
               "player_id": 17372,
               "name": "Chris Boswell",
               "lineup_slot_id": 17,
-              "injury_status": "ACTIVE",
+              "injury_status": "QUESTIONABLE",
               "pro_team_id": 23,
               "default_position_id": 5
             },
@@ -2998,7 +2998,7 @@
               "player_id": 4870653,
               "name": "KC Concepcion",
               "lineup_slot_id": 20,
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "ACTIVE",
               "pro_team_id": 5,
               "default_position_id": 3
             },
@@ -3079,7 +3079,7 @@
               "player_id": 4871023,
               "name": "Carnell Tate",
               "lineup_slot_id": 20,
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "OUT",
               "pro_team_id": 10,
               "default_position_id": 3
             },
@@ -3272,7 +3272,7 @@
               "player_id": 4711533,
               "name": "Ollie Gordon II",
               "lineup_slot_id": 20,
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "ACTIVE",
               "pro_team_id": 15,
               "default_position_id": 2
             },
@@ -3313,7 +3313,7 @@
               "player_id": 4430807,
               "name": "Bijan Robinson",
               "lineup_slot_id": 2,
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "OUT",
               "pro_team_id": 1,
               "default_position_id": 2
             },
