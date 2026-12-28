@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-27T17:27:22.821274+00:00",
+  "updated_at_utc": "2026-12-28T21:37:06.742620+00:00",
   "leagues": {
     "2026 Pop-a-Top": {
       "league_id": 820491,
@@ -356,7 +356,7 @@
               "player_id": 4241389,
               "name": "CeeDee Lamb",
               "lineup_slot_id": 4,
-              "injury_status": "ACTIVE",
+              "injury_status": "QUESTIONABLE",
               "pro_team_id": 6,
               "default_position_id": 3
             },
@@ -2016,7 +2016,7 @@
               "player_id": 4241389,
               "name": "CeeDee Lamb",
               "lineup_slot_id": 4,
-              "injury_status": "ACTIVE",
+              "injury_status": "QUESTIONABLE",
               "pro_team_id": 6,
               "default_position_id": 3
             },
@@ -2491,7 +2491,7 @@
               "player_id": 4432773,
               "name": "Brian Thomas Jr.",
               "lineup_slot_id": 20,
-              "injury_status": "ACTIVE",
+              "injury_status": "QUESTIONABLE",
               "pro_team_id": 30,
               "default_position_id": 3
             },
@@ -2547,7 +2547,7 @@
               "player_id": 4879194,
               "name": "Josh Cameron",
               "lineup_slot_id": 20,
-              "injury_status": "ACTIVE",
+              "injury_status": "QUESTIONABLE",
               "pro_team_id": 30,
               "default_position_id": 3
             },
