@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2026-12-28T21:37:06.742620+00:00",
+  "updated_at_utc": "2026-12-29T18:58:30.164864+00:00",
   "leagues": {
     "2026 Pop-a-Top": {
       "league_id": 820491,
       "league_name": "2026 Pop-a-Top",
       "season": 2026,
-      "week": 16,
+      "week": 17,
       "team_count": 10,
       "lineup_slot_counts": {
         "0": 1,
@@ -349,7 +349,7 @@
           "team_id": 1,
           "record": {
             "wins": 11,
-            "losses": 4
+            "losses": 5
           },
           "roster": [
             {
@@ -477,7 +477,7 @@
         {
           "team_id": 3,
           "record": {
-            "wins": 6,
+            "wins": 7,
             "losses": 9
           },
           "roster": [
@@ -485,7 +485,7 @@
               "player_id": 4429795,
               "name": "Jahmyr Gibbs",
               "lineup_slot_id": 3,
-              "injury_status": "ACTIVE",
+              "injury_status": "QUESTIONABLE",
               "pro_team_id": 8,
               "default_position_id": 2
             },
@@ -493,7 +493,7 @@
               "player_id": 4426502,
               "name": "Drake London",
               "lineup_slot_id": 20,
-              "injury_status": "OUT",
+              "injury_status": "QUESTIONABLE",
               "pro_team_id": 1,
               "default_position_id": 3
             },
@@ -557,7 +557,7 @@
               "player_id": 4361411,
               "name": "Pat Freiermuth",
               "lineup_slot_id": 20,
-              "injury_status": "OUT",
+              "injury_status": "QUESTIONABLE",
               "pro_team_id": 23,
               "default_position_id": 4
             },
@@ -607,7 +607,7 @@
           "team_id": 4,
           "record": {
             "wins": 5,
-            "losses": 10
+            "losses": 11
           },
           "roster": [
             {
@@ -646,7 +646,7 @@
               "player_id": 4871023,
               "name": "Carnell Tate",
               "lineup_slot_id": 20,
-              "injury_status": "OUT",
+              "injury_status": "QUESTIONABLE",
               "pro_team_id": 10,
               "default_position_id": 3
             },
@@ -654,7 +654,7 @@
               "player_id": 16737,
               "name": "Mike Evans",
               "lineup_slot_id": 4,
-              "injury_status": "OUT",
+              "injury_status": "QUESTIONABLE",
               "pro_team_id": 25,
               "default_position_id": 3
             },
@@ -735,7 +735,7 @@
         {
           "team_id": 6,
           "record": {
-            "wins": 9,
+            "wins": 10,
             "losses": 6
           },
           "roster": [
@@ -864,7 +864,7 @@
         {
           "team_id": 7,
           "record": {
-            "wins": 9,
+            "wins": 10,
             "losses": 6
           },
           "roster": [
@@ -993,7 +993,7 @@
         {
           "team_id": 8,
           "record": {
-            "wins": 3,
+            "wins": 4,
             "losses": 12
           },
           "roster": [
@@ -1001,7 +1001,7 @@
               "player_id": 4374302,
               "name": "Amon-Ra St. Brown",
               "lineup_slot_id": 4,
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "ACTIVE",
               "pro_team_id": 8,
               "default_position_id": 3
             },
@@ -1123,14 +1123,14 @@
           "team_id": 9,
           "record": {
             "wins": 7,
-            "losses": 8
+            "losses": 9
           },
           "roster": [
             {
               "player_id": 4430807,
               "name": "Bijan Robinson",
               "lineup_slot_id": 20,
-              "injury_status": "OUT",
+              "injury_status": "QUESTIONABLE",
               "pro_team_id": 1,
               "default_position_id": 2
             },
@@ -1251,7 +1251,7 @@
         {
           "team_id": 13,
           "record": {
-            "wins": 9,
+            "wins": 10,
             "losses": 6
           },
           "roster": [
@@ -1267,7 +1267,7 @@
               "player_id": 4362238,
               "name": "Chase Brown",
               "lineup_slot_id": 20,
-              "injury_status": "OUT",
+              "injury_status": "ACTIVE",
               "pro_team_id": 4,
               "default_position_id": 2
             },
@@ -1323,7 +1323,7 @@
               "player_id": 3126486,
               "name": "Deebo Samuel Sr.",
               "lineup_slot_id": 20,
-              "injury_status": "OUT",
+              "injury_status": "QUESTIONABLE",
               "pro_team_id": 25,
               "default_position_id": 3
             },
@@ -1381,7 +1381,7 @@
           "team_id": 14,
           "record": {
             "wins": 8,
-            "losses": 7
+            "losses": 8
           },
           "roster": [
             {
@@ -1510,7 +1510,7 @@
           "team_id": 15,
           "record": {
             "wins": 8,
-            "losses": 7
+            "losses": 8
           },
           "roster": [
             {
@@ -1573,7 +1573,7 @@
               "player_id": 4426385,
               "name": "Zach Charbonnet",
               "lineup_slot_id": 20,
-              "injury_status": "OUT",
+              "injury_status": "QUESTIONABLE",
               "pro_team_id": 26,
               "default_position_id": 2
             },
@@ -1641,7 +1641,7 @@
       "league_id": 415719,
       "league_name": "MUDCATS",
       "season": 2026,
-      "week": 16,
+      "week": 17,
       "team_count": 10,
       "lineup_slot_counts": {
         "0": 1,
@@ -2055,7 +2055,7 @@
             {
               "player_id": -16026,
               "name": "Seahawks D/ST",
-              "lineup_slot_id": 16,
+              "lineup_slot_id": 20,
               "injury_status": null,
               "pro_team_id": 26,
               "default_position_id": 16
@@ -2087,7 +2087,7 @@
             {
               "player_id": -16012,
               "name": "Chiefs D/ST",
-              "lineup_slot_id": 20,
+              "lineup_slot_id": 16,
               "injury_status": null,
               "pro_team_id": 12,
               "default_position_id": 16
@@ -2153,7 +2153,7 @@
               "player_id": 4429795,
               "name": "Jahmyr Gibbs",
               "lineup_slot_id": 3,
-              "injury_status": "ACTIVE",
+              "injury_status": "QUESTIONABLE",
               "pro_team_id": 8,
               "default_position_id": 2
             },
@@ -2192,8 +2192,8 @@
             {
               "player_id": 16737,
               "name": "Mike Evans",
-              "lineup_slot_id": 20,
-              "injury_status": "OUT",
+              "lineup_slot_id": 4,
+              "injury_status": "QUESTIONABLE",
               "pro_team_id": 25,
               "default_position_id": 3
             },
@@ -2264,7 +2264,7 @@
             {
               "player_id": -16002,
               "name": "Bills D/ST",
-              "lineup_slot_id": 20,
+              "lineup_slot_id": 16,
               "injury_status": null,
               "pro_team_id": 2,
               "default_position_id": 16
@@ -2272,7 +2272,7 @@
             {
               "player_id": -16018,
               "name": "Saints D/ST",
-              "lineup_slot_id": 16,
+              "lineup_slot_id": 20,
               "injury_status": null,
               "pro_team_id": 18,
               "default_position_id": 16
@@ -2280,7 +2280,7 @@
             {
               "player_id": 4883647,
               "name": "Elic Ayomanor",
-              "lineup_slot_id": 4,
+              "lineup_slot_id": 20,
               "injury_status": "ACTIVE",
               "pro_team_id": 10,
               "default_position_id": 3
@@ -2298,7 +2298,7 @@
               "player_id": 4362238,
               "name": "Chase Brown",
               "lineup_slot_id": 20,
-              "injury_status": "OUT",
+              "injury_status": "ACTIVE",
               "pro_team_id": 4,
               "default_position_id": 2
             },
@@ -2370,7 +2370,7 @@
               "player_id": 4361411,
               "name": "Pat Freiermuth",
               "lineup_slot_id": 20,
-              "injury_status": "OUT",
+              "injury_status": "QUESTIONABLE",
               "pro_team_id": 23,
               "default_position_id": 4
             },
@@ -2386,7 +2386,7 @@
               "player_id": 4426385,
               "name": "Zach Charbonnet",
               "lineup_slot_id": 20,
-              "injury_status": "OUT",
+              "injury_status": "QUESTIONABLE",
               "pro_team_id": 26,
               "default_position_id": 2
             },
@@ -2426,7 +2426,7 @@
               "player_id": 3116389,
               "name": "Samaje Perine",
               "lineup_slot_id": 3,
-              "injury_status": "ACTIVE",
+              "injury_status": "QUESTIONABLE",
               "pro_team_id": 4,
               "default_position_id": 2
             }
@@ -2451,7 +2451,7 @@
               "player_id": 4426502,
               "name": "Drake London",
               "lineup_slot_id": 4,
-              "injury_status": "OUT",
+              "injury_status": "QUESTIONABLE",
               "pro_team_id": 1,
               "default_position_id": 3
             },
@@ -3079,7 +3079,7 @@
               "player_id": 4871023,
               "name": "Carnell Tate",
               "lineup_slot_id": 20,
-              "injury_status": "OUT",
+              "injury_status": "QUESTIONABLE",
               "pro_team_id": 10,
               "default_position_id": 3
             },
@@ -3168,7 +3168,7 @@
               "player_id": 4374302,
               "name": "Amon-Ra St. Brown",
               "lineup_slot_id": 4,
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "ACTIVE",
               "pro_team_id": 8,
               "default_position_id": 3
             },
@@ -3313,7 +3313,7 @@
               "player_id": 4430807,
               "name": "Bijan Robinson",
               "lineup_slot_id": 2,
-              "injury_status": "OUT",
+              "injury_status": "QUESTIONABLE",
               "pro_team_id": 1,
               "default_position_id": 2
             },
@@ -3401,7 +3401,7 @@
               "player_id": 4683062,
               "name": "Xavier Worthy",
               "lineup_slot_id": 20,
-              "injury_status": "ACTIVE",
+              "injury_status": "QUESTIONABLE",
               "pro_team_id": 12,
               "default_position_id": 3
             },
