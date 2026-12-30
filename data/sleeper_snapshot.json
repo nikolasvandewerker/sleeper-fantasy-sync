@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-29T18:58:29.345967+00:00",
+  "updated_at_utc": "2026-12-30T23:27:05.532376+00:00",
   "season": "2026",
   "week": 17,
   "leagues": {
@@ -171,13 +171,13 @@
           "slot": "QB"
         },
         {
-          "id": "8154",
-          "name": "Brian Robinson Jr.",
+          "id": "9224",
+          "name": "Chase Brown",
           "slot": "RB"
         },
         {
-          "id": "0",
-          "name": null,
+          "id": "9509",
+          "name": "Bijan Robinson",
           "slot": "RB"
         },
         {
@@ -206,8 +206,8 @@
           "slot": "FLEX"
         },
         {
-          "id": "11435",
-          "name": "Emanuel Wilson",
+          "id": "5995",
+          "name": "Justice Hill",
           "slot": "FLEX"
         },
         {
@@ -223,6 +223,10 @@
       ],
       "bench": [
         {
+          "id": "11435",
+          "name": "Emanuel Wilson"
+        },
+        {
           "id": "12495",
           "name": "Ollie Gordon II"
         },
@@ -231,20 +235,12 @@
           "name": "DK Metcalf"
         },
         {
-          "id": "5995",
-          "name": "Justice Hill"
-        },
-        {
           "id": "6804",
           "name": "Jordan Love"
         },
         {
-          "id": "9224",
-          "name": "Chase Brown"
-        },
-        {
-          "id": "9509",
-          "name": "Bijan Robinson"
+          "id": "8154",
+          "name": "Brian Robinson Jr."
         },
         {
           "id": "NO",
@@ -252,108 +248,108 @@
         }
       ],
       "reserve": [],
-      "opponent_roster_id": 1,
+      "opponent_roster_id": 7,
       "recent_transactions": [],
       "unrostered_trending_adds": [
         {
-          "id": "11579",
-          "name": "Audric Estime",
-          "adds": 252930
-        },
-        {
-          "id": "13303",
-          "name": "Cade Klubnik",
-          "adds": 207315
-        },
-        {
-          "id": "11562",
-          "name": "Spencer Rattler",
-          "adds": 198240
-        },
-        {
           "id": "12482",
           "name": "Savion Williams",
-          "adds": 181601
+          "adds": 521696
         },
         {
           "id": "CLE",
           "name": "CLE",
-          "adds": 177814
+          "adds": 466158
+        },
+        {
+          "id": "11562",
+          "name": "Spencer Rattler",
+          "adds": 413328
+        },
+        {
+          "id": "11579",
+          "name": "Audric Estime",
+          "adds": 301644
         },
         {
           "id": "LV",
           "name": "LV",
-          "adds": 139566
+          "adds": 289140
+        },
+        {
+          "id": "13303",
+          "name": "Cade Klubnik",
+          "adds": 167796
         },
         {
           "id": "13289",
           "name": "Drew Allar",
-          "adds": 112599
-        },
-        {
-          "id": "BUF",
-          "name": "BUF",
-          "adds": 68403
-        },
-        {
-          "id": "13296",
-          "name": "Caleb Douglas",
-          "adds": 54232
-        },
-        {
-          "id": "13301",
-          "name": "Antonio Williams",
-          "adds": 50723
+          "adds": 144171
         },
         {
           "id": "11783",
           "name": "Ryan Flournoy",
-          "adds": 50224
-        },
-        {
-          "id": "12535",
-          "name": "Isaac TeSlaa",
-          "adds": 33232
+          "adds": 139384
         },
         {
           "id": "11655",
           "name": "Tyrone Tracy Jr.",
-          "adds": 32966
+          "adds": 117388
         },
         {
-          "id": "12533",
-          "name": "Jacory Croskey-Merritt",
-          "adds": 32427
+          "id": "BUF",
+          "name": "BUF",
+          "adds": 102448
         },
         {
-          "id": "6650",
-          "name": "Chase McLaughlin",
-          "adds": 30144
+          "id": "2306",
+          "name": "Jameis Winston",
+          "adds": 81985
         },
         {
           "id": "12524",
           "name": "Shedeur Sanders",
-          "adds": 27752
+          "adds": 78512
+        },
+        {
+          "id": "2747",
+          "name": "Jason Myers",
+          "adds": 73900
+        },
+        {
+          "id": "13301",
+          "name": "Antonio Williams",
+          "adds": 69844
         },
         {
           "id": "13281",
           "name": "Jordyn Tyson",
-          "adds": 27704
-        },
-        {
-          "id": "9480",
-          "name": "Brenton Strange",
-          "adds": 26748
+          "adds": 55120
         },
         {
           "id": "13287",
           "name": "Jeremiyah Love",
-          "adds": 25985
+          "adds": 53100
         },
         {
-          "id": "11628",
-          "name": "Marvin Harrison Jr.",
-          "adds": 24544
+          "id": "9480",
+          "name": "Brenton Strange",
+          "adds": 51804
+        },
+        {
+          "id": "13296",
+          "name": "Caleb Douglas",
+          "adds": 51440
+        },
+        {
+          "id": "13293",
+          "name": "Ja'Kobi Lane",
+          "adds": 49314
+        },
+        {
+          "id": "6650",
+          "name": "Chase McLaughlin",
+          "adds": 46288
         }
       ]
     },
@@ -490,108 +486,108 @@
         }
       ],
       "reserve": [],
-      "opponent_roster_id": 2,
+      "opponent_roster_id": 9,
       "recent_transactions": [],
       "unrostered_trending_adds": [
         {
-          "id": "13303",
-          "name": "Cade Klubnik",
-          "adds": 207315
-        },
-        {
           "id": "12482",
           "name": "Savion Williams",
-          "adds": 181601
-        },
-        {
-          "id": "12718",
-          "name": "Konata Mumpfield",
-          "adds": 115254
-        },
-        {
-          "id": "13289",
-          "name": "Drew Allar",
-          "adds": 112599
+          "adds": 521696
         },
         {
           "id": "5995",
           "name": "Justice Hill",
-          "adds": 101124
+          "adds": 457965
+        },
+        {
+          "id": "12718",
+          "name": "Konata Mumpfield",
+          "adds": 328266
         },
         {
           "id": "11729",
           "name": "Sione Vaki",
-          "adds": 81060
+          "adds": 208999
         },
         {
-          "id": "13296",
-          "name": "Caleb Douglas",
-          "adds": 54232
+          "id": "13303",
+          "name": "Cade Klubnik",
+          "adds": 167796
         },
         {
-          "id": "13301",
-          "name": "Antonio Williams",
-          "adds": 50723
+          "id": "13289",
+          "name": "Drew Allar",
+          "adds": 144171
         },
         {
           "id": "11783",
           "name": "Ryan Flournoy",
-          "adds": 50224
-        },
-        {
-          "id": "JAX",
-          "name": "JAX",
-          "adds": 44562
+          "adds": 139384
         },
         {
           "id": "1264",
           "name": "Justin Tucker",
-          "adds": 40140
-        },
-        {
-          "id": "12535",
-          "name": "Isaac TeSlaa",
-          "adds": 33232
+          "adds": 121212
         },
         {
           "id": "11655",
           "name": "Tyrone Tracy Jr.",
-          "adds": 32966
+          "adds": 117388
         },
         {
-          "id": "12533",
-          "name": "Jacory Croskey-Merritt",
-          "adds": 32427
-        },
-        {
-          "id": "6650",
-          "name": "Chase McLaughlin",
-          "adds": 30144
+          "id": "2306",
+          "name": "Jameis Winston",
+          "adds": 81985
         },
         {
           "id": "12524",
           "name": "Shedeur Sanders",
-          "adds": 27752
+          "adds": 78512
         },
         {
-          "id": "13281",
-          "name": "Jordyn Tyson",
-          "adds": 27704
+          "id": "13301",
+          "name": "Antonio Williams",
+          "adds": 69844
         },
         {
-          "id": "9480",
-          "name": "Brenton Strange",
-          "adds": 26748
+          "id": "JAX",
+          "name": "JAX",
+          "adds": 63036
         },
         {
           "id": "7042",
           "name": "Tyler Bass",
-          "adds": 25710
+          "adds": 60345
         },
         {
-          "id": "9754",
-          "name": "Quentin Johnston",
-          "adds": 24913
+          "id": "13281",
+          "name": "Jordyn Tyson",
+          "adds": 55120
+        },
+        {
+          "id": "9480",
+          "name": "Brenton Strange",
+          "adds": 51804
+        },
+        {
+          "id": "13296",
+          "name": "Caleb Douglas",
+          "adds": 51440
+        },
+        {
+          "id": "13293",
+          "name": "Ja'Kobi Lane",
+          "adds": 49314
+        },
+        {
+          "id": "6650",
+          "name": "Chase McLaughlin",
+          "adds": 46288
+        },
+        {
+          "id": "12533",
+          "name": "Jacory Croskey-Merritt",
+          "adds": 37143
         }
       ]
     }
