@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-31T18:54:45.312679+00:00",
+  "updated_at_utc": "2027-01-01T18:57:05.726309+00:00",
   "season": "2026",
   "week": 17,
   "leagues": {
@@ -181,8 +181,8 @@
           "slot": "RB"
         },
         {
-          "id": "0",
-          "name": null,
+          "id": "5846",
+          "name": "DK Metcalf",
           "slot": "WR"
         },
         {
@@ -201,8 +201,8 @@
           "slot": "TE"
         },
         {
-          "id": "5844",
-          "name": "T.J. Hockenson",
+          "id": "12495",
+          "name": "Ollie Gordon II",
           "slot": "FLEX"
         },
         {
@@ -223,28 +223,24 @@
       ],
       "bench": [
         {
-          "id": "11435",
-          "name": "Emanuel Wilson"
+          "id": "11579",
+          "name": "Audric Estime"
         },
         {
           "id": "12482",
           "name": "Savion Williams"
         },
         {
-          "id": "12495",
-          "name": "Ollie Gordon II"
+          "id": "13287",
+          "name": "Jeremiyah Love"
         },
         {
-          "id": "5846",
-          "name": "DK Metcalf"
+          "id": "5844",
+          "name": "T.J. Hockenson"
         },
         {
           "id": "6804",
           "name": "Jordan Love"
-        },
-        {
-          "id": "8154",
-          "name": "Brian Robinson Jr."
         },
         {
           "id": "NO",
@@ -254,6 +250,93 @@
       "reserve": [],
       "opponent_roster_id": 7,
       "recent_transactions": [
+        {
+          "status": "complete",
+          "type": "waiver",
+          "metadata": {
+            "notes": "Your waiver claim was processed successfully!"
+          },
+          "created": 1798759403440,
+          "settings": {
+            "seq": 0
+          },
+          "leg": 17,
+          "draft_picks": [],
+          "creator": "403777925922467840",
+          "transaction_id": "1444505270670589952",
+          "adds": {
+            "13414": 1
+          },
+          "drops": {
+            "BAL": 1
+          },
+          "consenter_ids": [
+            1
+          ],
+          "roster_ids": [
+            1
+          ],
+          "status_updated": 1798790531862,
+          "waiver_budget": []
+        },
+        {
+          "status": "complete",
+          "type": "waiver",
+          "metadata": {
+            "notes": "Your waiver claim was processed successfully!"
+          },
+          "created": 1798747799928,
+          "settings": {
+            "seq": 2
+          },
+          "leg": 17,
+          "draft_picks": [],
+          "creator": "1394804934028853248",
+          "transaction_id": "1444456602013831168",
+          "adds": {
+            "11579": 6
+          },
+          "drops": {
+            "8154": 6
+          },
+          "consenter_ids": [
+            6
+          ],
+          "roster_ids": [
+            6
+          ],
+          "status_updated": 1798790531862,
+          "waiver_budget": []
+        },
+        {
+          "status": "complete",
+          "type": "waiver",
+          "metadata": {
+            "notes": "Your waiver claim was processed successfully!"
+          },
+          "created": 1798747792498,
+          "settings": {
+            "seq": 1
+          },
+          "leg": 17,
+          "draft_picks": [],
+          "creator": "1394804934028853248",
+          "transaction_id": "1444456570850148358",
+          "adds": {
+            "13287": 6
+          },
+          "drops": {
+            "11435": 6
+          },
+          "consenter_ids": [
+            6
+          ],
+          "roster_ids": [
+            6
+          ],
+          "status_updated": 1798790531862,
+          "waiver_budget": []
+        },
         {
           "status": "complete",
           "type": "waiver",
@@ -271,12 +354,12 @@
           "adds": {
             "12482": 6
           },
-          "consenter_ids": [
-            6
-          ],
           "drops": {
             "12499": 6
           },
+          "consenter_ids": [
+            6
+          ],
           "roster_ids": [
             6
           ],
@@ -286,104 +369,104 @@
       ],
       "unrostered_trending_adds": [
         {
+          "id": "8205",
+          "name": "Isiah Pacheco",
+          "adds": 164264
+        },
+        {
           "id": "CLE",
           "name": "CLE",
-          "adds": 198485
-        },
-        {
-          "id": "11562",
-          "name": "Spencer Rattler",
-          "adds": 165520
-        },
-        {
-          "id": "LV",
-          "name": "LV",
-          "adds": 129138
+          "adds": 126868
         },
         {
           "id": "11783",
           "name": "Ryan Flournoy",
-          "adds": 73256
+          "adds": 118368
         },
         {
-          "id": "11579",
-          "name": "Audric Estime",
-          "adds": 65259
-        },
-        {
-          "id": "13289",
-          "name": "Drew Allar",
-          "adds": 60336
+          "id": "11562",
+          "name": "Spencer Rattler",
+          "adds": 105688
         },
         {
           "id": "3286",
           "name": "Demarcus Robinson",
-          "adds": 52158
+          "adds": 75924
         },
         {
-          "id": "2747",
-          "name": "Jason Myers",
-          "adds": 41015
+          "id": "LV",
+          "name": "LV",
+          "adds": 66096
+        },
+        {
+          "id": "13289",
+          "name": "Drew Allar",
+          "adds": 41292
         },
         {
           "id": "9480",
           "name": "Brenton Strange",
-          "adds": 35820
+          "adds": 31743
         },
         {
-          "id": "12524",
-          "name": "Shedeur Sanders",
-          "adds": 35560
-        },
-        {
-          "id": "BUF",
-          "name": "BUF",
-          "adds": 34950
-        },
-        {
-          "id": "13303",
-          "name": "Cade Klubnik",
-          "adds": 33894
-        },
-        {
-          "id": "13287",
-          "name": "Jeremiyah Love",
-          "adds": 31500
-        },
-        {
-          "id": "2306",
-          "name": "Jameis Winston",
-          "adds": 30874
-        },
-        {
-          "id": "4144",
-          "name": "Jonnu Smith",
-          "adds": 28147
+          "id": "2747",
+          "name": "Jason Myers",
+          "adds": 30695
         },
         {
           "id": "11655",
           "name": "Tyrone Tracy Jr.",
-          "adds": 27626
+          "adds": 30236
+        },
+        {
+          "id": "4144",
+          "name": "Jonnu Smith",
+          "adds": 27041
+        },
+        {
+          "id": "12524",
+          "name": "Shedeur Sanders",
+          "adds": 25824
+        },
+        {
+          "id": "2306",
+          "name": "Jameis Winston",
+          "adds": 23129
+        },
+        {
+          "id": "6828",
+          "name": "A.J. Dillon",
+          "adds": 22312
+        },
+        {
+          "id": "12467",
+          "name": "Jordan James",
+          "adds": 21088
         },
         {
           "id": "11603",
           "name": "AJ Barner",
-          "adds": 24516
+          "adds": 20874
         },
         {
           "id": "13296",
           "name": "Caleb Douglas",
-          "adds": 23280
+          "adds": 20504
         },
         {
-          "id": "13293",
-          "name": "Ja'Kobi Lane",
-          "adds": 23038
+          "id": "13281",
+          "name": "Jordyn Tyson",
+          "adds": 18744
         },
         {
-          "id": "13301",
-          "name": "Antonio Williams",
-          "adds": 21906
+          "id": "167",
+          "name": "Tom Brady",
+          "adds": 18100
+        },
+        {
+          "id": "13324",
+          "name": "Matt Hibner",
+          "adds": 17192
         }
       ]
     },
@@ -456,23 +539,23 @@
       ],
       "starters": [
         {
-          "id": "9758",
-          "name": "C.J. Stroud",
+          "id": "2306",
+          "name": "Jameis Winston",
           "slot": "QB"
         },
         {
-          "id": "4034",
-          "name": "Christian McCaffrey",
+          "id": "13414",
+          "name": "Kaelon Black",
           "slot": "RB"
         },
         {
-          "id": "8154",
-          "name": "Brian Robinson Jr.",
+          "id": "12495",
+          "name": "Ollie Gordon II",
           "slot": "RB"
         },
         {
-          "id": "6786",
-          "name": "CeeDee Lamb",
+          "id": "12519",
+          "name": "Luther Burden III",
           "slot": "WR"
         },
         {
@@ -486,8 +569,8 @@
           "slot": "TE"
         },
         {
-          "id": "12519",
-          "name": "Luther Burden III",
+          "id": "8134",
+          "name": "Khalil Shakir",
           "slot": "WRRB_FLEX"
         },
         {
@@ -496,23 +579,23 @@
           "slot": "K"
         },
         {
-          "id": "LAC",
-          "name": "LAC",
+          "id": "MIN",
+          "name": "MIN",
           "slot": "DEF"
         }
       ],
       "bench": [
         {
-          "id": "8134",
-          "name": "Khalil Shakir"
+          "id": "4034",
+          "name": "Christian McCaffrey"
+        },
+        {
+          "id": "6786",
+          "name": "CeeDee Lamb"
         },
         {
           "id": "8146",
           "name": "Garrett Wilson"
-        },
-        {
-          "id": "8155",
-          "name": "Breece Hall"
         },
         {
           "id": "9228",
@@ -526,6 +609,156 @@
           "status": "complete",
           "type": "free_agent",
           "metadata": null,
+          "created": 1798770177253,
+          "settings": null,
+          "leg": 17,
+          "draft_picks": [],
+          "creator": "1401590395703427072",
+          "transaction_id": "1444550459321765888",
+          "adds": {
+            "KC": 9
+          },
+          "drops": {
+            "HOU": 9
+          },
+          "consenter_ids": [
+            9
+          ],
+          "roster_ids": [
+            9
+          ],
+          "status_updated": 1798770177253,
+          "waiver_budget": []
+        },
+        {
+          "status": "complete",
+          "type": "free_agent",
+          "metadata": null,
+          "created": 1798759746218,
+          "settings": null,
+          "leg": 17,
+          "draft_picks": [],
+          "creator": "1394804934028853248",
+          "transaction_id": "1444506708389937152",
+          "adds": {
+            "13414": 1
+          },
+          "drops": {
+            "11579": 1
+          },
+          "consenter_ids": [
+            1
+          ],
+          "roster_ids": [
+            1
+          ],
+          "status_updated": 1798759746218,
+          "waiver_budget": []
+        },
+        {
+          "status": "complete",
+          "type": "free_agent",
+          "metadata": null,
+          "created": 1798757505520,
+          "settings": null,
+          "leg": 17,
+          "draft_picks": [],
+          "creator": "1394804934028853248",
+          "transaction_id": "1444497310217154560",
+          "adds": {
+            "2306": 1
+          },
+          "drops": {
+            "9758": 1
+          },
+          "consenter_ids": [
+            1
+          ],
+          "roster_ids": [
+            1
+          ],
+          "status_updated": 1798757505520,
+          "waiver_budget": []
+        },
+        {
+          "status": "complete",
+          "type": "free_agent",
+          "metadata": null,
+          "created": 1798757230731,
+          "settings": null,
+          "leg": 17,
+          "draft_picks": [],
+          "creator": "1394804934028853248",
+          "transaction_id": "1444496157672755200",
+          "adds": {
+            "MIN": 1
+          },
+          "drops": {
+            "LAC": 1
+          },
+          "consenter_ids": [
+            1
+          ],
+          "roster_ids": [
+            1
+          ],
+          "status_updated": 1798757230731,
+          "waiver_budget": []
+        },
+        {
+          "status": "complete",
+          "type": "free_agent",
+          "metadata": null,
+          "created": 1798757212688,
+          "settings": null,
+          "leg": 17,
+          "draft_picks": [],
+          "creator": "1394804934028853248",
+          "transaction_id": "1444496081994940416",
+          "adds": {
+            "12495": 1
+          },
+          "drops": {
+            "8155": 1
+          },
+          "consenter_ids": [
+            1
+          ],
+          "roster_ids": [
+            1
+          ],
+          "status_updated": 1798757212688,
+          "waiver_budget": []
+        },
+        {
+          "status": "complete",
+          "type": "free_agent",
+          "metadata": null,
+          "created": 1798757022994,
+          "settings": null,
+          "leg": 17,
+          "draft_picks": [],
+          "creator": "1394804934028853248",
+          "transaction_id": "1444495286356439040",
+          "adds": {
+            "11579": 1
+          },
+          "drops": {
+            "8154": 1
+          },
+          "consenter_ids": [
+            1
+          ],
+          "roster_ids": [
+            1
+          ],
+          "status_updated": 1798757022994,
+          "waiver_budget": []
+        },
+        {
+          "status": "complete",
+          "type": "free_agent",
+          "metadata": null,
           "created": 1798676847707,
           "settings": null,
           "leg": 17,
@@ -535,12 +768,12 @@
           "adds": {
             "13298": 10
           },
-          "consenter_ids": [
-            10
-          ],
           "drops": {
             "MIN": 10
           },
+          "consenter_ids": [
+            10
+          ],
           "roster_ids": [
             10
           ],
@@ -560,12 +793,12 @@
           "adds": {
             "12718": 10
           },
-          "consenter_ids": [
-            10
-          ],
           "drops": {
             "12482": 10
           },
+          "consenter_ids": [
+            10
+          ],
           "roster_ids": [
             10
           ],
@@ -585,12 +818,12 @@
           "adds": {
             "12482": 10
           },
-          "consenter_ids": [
-            10
-          ],
           "drops": {
             "11579": 10
           },
+          "consenter_ids": [
+            10
+          ],
           "roster_ids": [
             10
           ],
@@ -610,12 +843,12 @@
           "adds": {
             "5995": 10
           },
-          "consenter_ids": [
-            10
-          ],
           "drops": {
             "11435": 10
           },
+          "consenter_ids": [
+            10
+          ],
           "roster_ids": [
             10
           ],
@@ -625,104 +858,104 @@
       ],
       "unrostered_trending_adds": [
         {
-          "id": "12482",
-          "name": "Savion Williams",
-          "adds": 223286
+          "id": "11729",
+          "name": "Sione Vaki",
+          "adds": 173747
         },
         {
-          "id": "1264",
-          "name": "Justin Tucker",
-          "adds": 74886
+          "id": "8205",
+          "name": "Isiah Pacheco",
+          "adds": 164264
+        },
+        {
+          "id": "12482",
+          "name": "Savion Williams",
+          "adds": 156373
         },
         {
           "id": "11783",
           "name": "Ryan Flournoy",
-          "adds": 73256
-        },
-        {
-          "id": "11579",
-          "name": "Audric Estime",
-          "adds": 65259
-        },
-        {
-          "id": "13289",
-          "name": "Drew Allar",
-          "adds": 60336
+          "adds": 118368
         },
         {
           "id": "3286",
           "name": "Demarcus Robinson",
-          "adds": 52158
+          "adds": 75924
         },
         {
-          "id": "11729",
-          "name": "Sione Vaki",
-          "adds": 37198
+          "id": "1264",
+          "name": "Justin Tucker",
+          "adds": 56454
+        },
+        {
+          "id": "13289",
+          "name": "Drew Allar",
+          "adds": 41292
+        },
+        {
+          "id": "11579",
+          "name": "Audric Estime",
+          "adds": 39510
         },
         {
           "id": "9480",
           "name": "Brenton Strange",
-          "adds": 35820
-        },
-        {
-          "id": "12524",
-          "name": "Shedeur Sanders",
-          "adds": 35560
-        },
-        {
-          "id": "13303",
-          "name": "Cade Klubnik",
-          "adds": 33894
-        },
-        {
-          "id": "2306",
-          "name": "Jameis Winston",
-          "adds": 30874
+          "adds": 31743
         },
         {
           "id": "JAX",
           "name": "JAX",
-          "adds": 30168
-        },
-        {
-          "id": "4144",
-          "name": "Jonnu Smith",
-          "adds": 28147
+          "adds": 31278
         },
         {
           "id": "11655",
           "name": "Tyrone Tracy Jr.",
-          "adds": 27626
+          "adds": 30236
         },
         {
-          "id": "7042",
-          "name": "Tyler Bass",
-          "adds": 27550
+          "id": "4144",
+          "name": "Jonnu Smith",
+          "adds": 27041
+        },
+        {
+          "id": "12524",
+          "name": "Shedeur Sanders",
+          "adds": 25824
+        },
+        {
+          "id": "6828",
+          "name": "A.J. Dillon",
+          "adds": 22312
+        },
+        {
+          "id": "12467",
+          "name": "Jordan James",
+          "adds": 21088
         },
         {
           "id": "11603",
           "name": "AJ Barner",
-          "adds": 24516
+          "adds": 20874
         },
         {
           "id": "13296",
           "name": "Caleb Douglas",
-          "adds": 23280
+          "adds": 20504
         },
         {
-          "id": "13293",
-          "name": "Ja'Kobi Lane",
-          "adds": 23038
+          "id": "7042",
+          "name": "Tyler Bass",
+          "adds": 20395
         },
         {
-          "id": "13301",
-          "name": "Antonio Williams",
-          "adds": 21906
+          "id": "13281",
+          "name": "Jordyn Tyson",
+          "adds": 18744
         },
         {
-          "id": "6650",
-          "name": "Chase McLaughlin",
-          "adds": 21176
+          "id": "167",
+          "name": "Tom Brady",
+          "adds": 18100
         }
       ]
     }
